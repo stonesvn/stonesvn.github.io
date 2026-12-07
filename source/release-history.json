@@ -1,5 +1,53 @@
 [
   {
+    "tag": "v1.5.1",
+    "version": "1.5.1",
+    "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.5.1",
+    "publishedAt": "2026-12-07T04:17:52Z",
+    "notes": {
+      "en": {
+        "title": "Checkout safeguards and cancellable SVN tasks",
+        "items": [
+          "Correctly show localized checkout errors and protect the checkout form while a task is running.",
+          "Show status, elapsed time, and Cancel for checkout, update, commit, and connection checks.",
+          "Keep entered data after cancellation and refresh working-copy state. Cancellation does not undo completed changes; check the log before retrying a cancelled commit."
+        ]
+      },
+      "zh-CN": {
+        "title": "检出保护与 SVN 任务取消",
+        "items": [
+          "正确显示本地化检出错误，执行期间保护表单并阻止重复操作。",
+          "检出、更新、提交及连接检查显示状态、耗时和取消入口。",
+          "取消后保留输入并刷新工作副本。取消不会撤销已完成的修改，再次提交前应核对日志。"
+        ]
+      },
+      "zh-TW": {
+        "title": "簽出保護與 SVN 工作取消",
+        "items": [
+          "正確顯示本地化簽出錯誤，執行期間保護表單並防止重複操作。",
+          "簽出、更新、提交及連線檢查顯示狀態、耗時和取消入口。",
+          "取消後保留輸入並重新整理工作副本。取消不會復原已完成的修改，再次提交前應核對日誌。"
+        ]
+      },
+      "ja": {
+        "title": "チェックアウトの保護と SVN 操作のキャンセル",
+        "items": [
+          "各言語のチェックアウトエラーを正しく表示し、実行中のフォーム変更や重複操作を防ぎます。",
+          "チェックアウト、更新、コミット、接続確認に状態、経過時間、キャンセルを表示します。",
+          "キャンセル後も入力を保持し、作業コピーを更新します。完了済みの変更は元に戻りません。再コミット前にログを確認してください。"
+        ]
+      },
+      "ko": {
+        "title": "체크아웃 보호 및 SVN 작업 취소",
+        "items": [
+          "현지화된 체크아웃 오류를 올바르게 표시하고 실행 중 양식 변경과 중복 작업을 방지합니다.",
+          "체크아웃, 업데이트, 커밋 및 연결 확인에 상태, 경과 시간과 취소 기능을 표시합니다.",
+          "취소 후 입력을 유지하고 작업 사본 상태를 새로 고칩니다. 완료된 변경은 되돌리지 않으므로 다시 커밋하기 전에 로그를 확인하세요."
+        ]
+      }
+    }
+  },
+  {
     "tag": "v1.5.0",
     "version": "1.5.0",
     "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.5.0",
@@ -192,54 +240,6 @@
           "Windows, macOS, Linux 공식 설치 파일에 SVN이 포함됩니다.",
           "자동 모드는 내장 SVN을 먼저 실행하고 실패 시 시스템 SVN을 시도합니다. 사용자 지정 경로가 우선합니다.",
           "설정에서 사용 중인 SVN의 출처, 경로, 버전을 확인할 수 있습니다."
-        ]
-      }
-    }
-  },
-  {
-    "tag": "v1.2.1",
-    "version": "1.2.1",
-    "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.2.1",
-    "publishedAt": "2026-11-22T16:05:21Z",
-    "notes": {
-      "en": {
-        "title": "Single-row toolbar in narrow windows",
-        "items": [
-          "Keep workspace actions and Settings on one row, leaving more vertical space for the workspace.",
-          "Below 1024 pixels, change the language in Settings → Appearance.",
-          "Workspace screenshots show example conflict and incoming revision counts."
-        ]
-      },
-      "zh-CN": {
-        "title": "窄窗口使用单行顶栏",
-        "items": [
-          "工作区操作和设置保持在同一行，给工作区留出更多垂直空间。",
-          "窗口宽度低于 1024 像素时，通过「设置 → 外观 → 语言」切换语言。",
-          "工作区截图展示示例冲突数和远端待更新版本数。"
-        ]
-      },
-      "zh-TW": {
-        "title": "窄視窗採用單列工具列",
-        "items": [
-          "工作區操作和設定維持在同一列，為工作區保留更多垂直空間。",
-          "視窗寬度低於 1024 像素時，可在「設定 → 外觀 → 語言」切換語言。",
-          "工作區截圖顯示範例衝突數及遠端待更新版本數。"
-        ]
-      },
-      "ja": {
-        "title": "狭いウィンドウでもツールバーを 1 行に表示",
-        "items": [
-          "ワークスペースの操作と設定を 1 行に収め、作業領域を縦に広く使えます。",
-          "ウィンドウ幅が 1024 ピクセル未満の場合は、設定の外観から言語を切り替えられます。",
-          "ワークスペースのスクリーンショットに、競合件数と受信待ちリビジョン数の例を表示します。"
-        ]
-      },
-      "ko": {
-        "title": "좁은 창에서도 도구 모음을 한 줄로 표시",
-        "items": [
-          "작업 공간 기능과 설정을 한 줄에 배치해 작업 공간의 세로 영역을 넓혔습니다.",
-          "창 너비가 1024픽셀 미만이면 설정의 모양 항목에서 언어를 변경할 수 있습니다.",
-          "작업 공간 스크린샷에 충돌 수와 수신 대기 중인 리비전 수의 예시를 표시합니다."
         ]
       }
     }
