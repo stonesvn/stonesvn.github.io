@@ -1,48 +1,48 @@
 {
-  "tag": "v1.5.1",
-  "version": "1.5.1",
-  "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.5.1",
-  "publishedAt": "2026-12-07T04:17:52Z",
-  "sourceSha": "f1220703997de8b72c00e864ca2a5dee8c2041d3",
+  "tag": "v1.6.0",
+  "version": "1.6.0",
+  "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.6.0",
+  "publishedAt": "2026-12-07T04:38:47Z",
+  "sourceSha": "f62e40e9184898776e412e5d04197e2043370459",
   "notes": {
     "en": {
-      "title": "Checkout safeguards and cancellable SVN tasks",
+      "title": "Workspace groups and custom display names",
       "items": [
-        "Correctly show localized checkout errors and protect the checkout form while a task is running.",
-        "Show status, elapsed time, and Cancel for checkout, update, commit, and connection checks.",
-        "Keep entered data after cancellation and refresh working-copy state. Cancellation does not undo completed changes; check the log before retrying a cancelled commit."
+        "Organize working copies into single-level groups with saved collapse state, ordering, and menu-based moves.",
+        "Distinguish same-named folders using custom display names without renaming directories or changing SVN paths.",
+        "Search names and full paths; matching groups expand temporarily and existing working copies remain under Ungrouped."
       ]
     },
     "zh-CN": {
-      "title": "检出保护与 SVN 任务取消",
+      "title": "工作区分组与自定义显示名",
       "items": [
-        "正确显示本地化检出错误，执行期间保护表单并阻止重复操作。",
-        "检出、更新、提交及连接检查显示状态、耗时和取消入口。",
-        "取消后保留输入并刷新工作副本。取消不会撤销已完成的修改，再次提交前应核对日志。"
+        "支持单层分组、折叠记忆、排序和菜单移动，便于管理多个工作区。",
+        "自定义显示名可区分同名文件夹，不修改实际目录名称或 SVN 路径。",
+        "按名称和完整路径搜索，临时展开匹配分组；现有工作区保留在「未分组」。"
       ]
     },
     "zh-TW": {
-      "title": "簽出保護與 SVN 工作取消",
+      "title": "工作區群組與自訂顯示名稱",
       "items": [
-        "正確顯示本地化簽出錯誤，執行期間保護表單並防止重複操作。",
-        "簽出、更新、提交及連線檢查顯示狀態、耗時和取消入口。",
-        "取消後保留輸入並重新整理工作副本。取消不會復原已完成的修改，再次提交前應核對日誌。"
+        "支援單層群組、摺疊記憶、排序及選單移動，方便管理多個工作區。",
+        "自訂顯示名稱可區分同名資料夾，不修改實際目錄名稱或 SVN 路徑。",
+        "依名稱與完整路徑搜尋，暫時展開符合的群組；現有工作區保留於「未分組」。"
       ]
     },
     "ja": {
-      "title": "チェックアウトの保護と SVN 操作のキャンセル",
+      "title": "作業コピーのグループと表示名",
       "items": [
-        "各言語のチェックアウトエラーを正しく表示し、実行中のフォーム変更や重複操作を防ぎます。",
-        "チェックアウト、更新、コミット、接続確認に状態、経過時間、キャンセルを表示します。",
-        "キャンセル後も入力を保持し、作業コピーを更新します。完了済みの変更は元に戻りません。再コミット前にログを確認してください。"
+        "単一階層のグループで作業コピーを整理し、開閉状態の保存、並べ替え、メニューからの移動に対応。",
+        "表示名を設定して同名フォルダーのプロジェクトを区別。実際のフォルダー名や SVN パスは変更しません。",
+        "名前とフルパスで検索し、一致するグループを一時的に展開。既存の作業コピーは未分類に保持します。"
       ]
     },
     "ko": {
-      "title": "체크아웃 보호 및 SVN 작업 취소",
+      "title": "작업 사본 그룹 및 사용자 지정 표시 이름",
       "items": [
-        "현지화된 체크아웃 오류를 올바르게 표시하고 실행 중 양식 변경과 중복 작업을 방지합니다.",
-        "체크아웃, 업데이트, 커밋 및 연결 확인에 상태, 경과 시간과 취소 기능을 표시합니다.",
-        "취소 후 입력을 유지하고 작업 사본 상태를 새로 고칩니다. 완료된 변경은 되돌리지 않으므로 다시 커밋하기 전에 로그를 확인하세요."
+        "단일 단계 그룹으로 작업 사본을 정리하고 접기 상태 저장, 순서 변경 및 메뉴 이동을 지원합니다.",
+        "표시 이름으로 같은 이름의 폴더를 구분하며 실제 폴더 이름이나 SVN 경로는 변경하지 않습니다.",
+        "이름과 전체 경로를 검색하면 일치하는 그룹을 임시로 펼칩니다. 기존 작업 사본은 미분류에 유지됩니다."
       ]
     }
   }

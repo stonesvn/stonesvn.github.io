@@ -1,5 +1,53 @@
 [
   {
+    "tag": "v1.6.0",
+    "version": "1.6.0",
+    "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.6.0",
+    "publishedAt": "2026-12-07T04:38:47Z",
+    "notes": {
+      "en": {
+        "title": "Workspace groups and custom display names",
+        "items": [
+          "Organize working copies into single-level groups with saved collapse state, ordering, and menu-based moves.",
+          "Distinguish same-named folders using custom display names without renaming directories or changing SVN paths.",
+          "Search names and full paths; matching groups expand temporarily and existing working copies remain under Ungrouped."
+        ]
+      },
+      "zh-CN": {
+        "title": "工作区分组与自定义显示名",
+        "items": [
+          "支持单层分组、折叠记忆、排序和菜单移动，便于管理多个工作区。",
+          "自定义显示名可区分同名文件夹，不修改实际目录名称或 SVN 路径。",
+          "按名称和完整路径搜索，临时展开匹配分组；现有工作区保留在「未分组」。"
+        ]
+      },
+      "zh-TW": {
+        "title": "工作區群組與自訂顯示名稱",
+        "items": [
+          "支援單層群組、摺疊記憶、排序及選單移動，方便管理多個工作區。",
+          "自訂顯示名稱可區分同名資料夾，不修改實際目錄名稱或 SVN 路徑。",
+          "依名稱與完整路徑搜尋，暫時展開符合的群組；現有工作區保留於「未分組」。"
+        ]
+      },
+      "ja": {
+        "title": "作業コピーのグループと表示名",
+        "items": [
+          "単一階層のグループで作業コピーを整理し、開閉状態の保存、並べ替え、メニューからの移動に対応。",
+          "表示名を設定して同名フォルダーのプロジェクトを区別。実際のフォルダー名や SVN パスは変更しません。",
+          "名前とフルパスで検索し、一致するグループを一時的に展開。既存の作業コピーは未分類に保持します。"
+        ]
+      },
+      "ko": {
+        "title": "작업 사본 그룹 및 사용자 지정 표시 이름",
+        "items": [
+          "단일 단계 그룹으로 작업 사본을 정리하고 접기 상태 저장, 순서 변경 및 메뉴 이동을 지원합니다.",
+          "표시 이름으로 같은 이름의 폴더를 구분하며 실제 폴더 이름이나 SVN 경로는 변경하지 않습니다.",
+          "이름과 전체 경로를 검색하면 일치하는 그룹을 임시로 펼칩니다. 기존 작업 사본은 미분류에 유지됩니다."
+        ]
+      }
+    }
+  },
+  {
     "tag": "v1.5.1",
     "version": "1.5.1",
     "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.5.1",
@@ -192,54 +240,6 @@
           "내장 SVN이 캐시된 인증 정보를 사용할 수 없으면 앱에서 사용자 이름과 비밀번호를 입력할 수 있습니다.",
           "인증 정보는 현재 세션의 메모리에만 유지되며 비밀번호는 설정이나 명령 인수에 저장되지 않습니다.",
           "인증 재시도 시 서버별 TLS 호환 설정과 인증서 예외가 유지됩니다."
-        ]
-      }
-    }
-  },
-  {
-    "tag": "v1.3.0",
-    "version": "1.3.0",
-    "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.3.0",
-    "publishedAt": "2026-11-24T14:22:38Z",
-    "notes": {
-      "en": {
-        "title": "Bundled SVN command line",
-        "items": [
-          "Official Windows, macOS, and Linux installers include SVN.",
-          "Automatic mode prefers bundled SVN and falls back to system SVN. A configured executable path takes priority.",
-          "Settings shows the active SVN source, path, and version."
-        ]
-      },
-      "zh-CN": {
-        "title": "安装包内置 SVN 命令行",
-        "items": [
-          "Windows、macOS 和 Linux 正式安装包内置 SVN。",
-          "自动模式优先使用内置 SVN，启动失败后尝试系统 SVN。自定义路径优先。",
-          "「设置」显示当前 SVN 的来源、路径和版本。"
-        ]
-      },
-      "zh-TW": {
-        "title": "安裝程式內建 SVN 命令列",
-        "items": [
-          "Windows、macOS 和 Linux 正式安裝程式內建 SVN。",
-          "自動模式優先使用內建 SVN，啟動失敗後改用系統 SVN。自訂路徑優先。",
-          "「設定」顯示目前 SVN 的來源、路徑與版本。"
-        ]
-      },
-      "ja": {
-        "title": "SVN コマンドラインを同梱",
-        "items": [
-          "Windows、macOS、Linux の公式インストーラーに SVN を同梱しました。",
-          "自動モードでは同梱の SVN を優先し、起動できなければシステムの SVN を試します。指定した実行ファイルのパスが優先されます。",
-          "設定で使用中の SVN の種類、パス、バージョンを確認できます。"
-        ]
-      },
-      "ko": {
-        "title": "SVN 명령줄 도구 내장",
-        "items": [
-          "Windows, macOS, Linux 공식 설치 파일에 SVN이 포함됩니다.",
-          "자동 모드는 내장 SVN을 먼저 실행하고 실패 시 시스템 SVN을 시도합니다. 사용자 지정 경로가 우선합니다.",
-          "설정에서 사용 중인 SVN의 출처, 경로, 버전을 확인할 수 있습니다."
         ]
       }
     }
