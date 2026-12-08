@@ -25,7 +25,7 @@ const languages=['en','zh-CN','zh-TW','ja','ko'];
 const locales={'zh-CN':'zh_CN','zh-TW':'zh_TW',en:'en_US',ja:'ja_JP',ko:'ko_KR'};
 const names={'zh-CN':'简体中文','zh-TW':'繁體中文',en:'English',ja:'日本語',ko:'한국어'};
 const readmes={'zh-CN':'README.cn.md','zh-TW':'README.zh-TW.md',en:'README.md',ja:'README.ja.md',ko:'README.ko.md'};
-const titles={"zh-CN": "StoneSVN · 更顺手的 macOS SVN 客户端，支持全局忽略", "zh-TW": "StoneSVN · 更順手的 macOS SVN 用戶端，支援全域忽略", "en": "StoneSVN · SVN for macOS with Global Ignore | Windows & Linux", "ja": "StoneSVN · 共通の除外ルールで使いやすい macOS SVN クライアント", "ko": "StoneSVN · 전역 파일 제외를 지원하는 macOS SVN 클라이언트"};
+const titles={"zh-CN": "StoneSVN · 开源 SVN 和 Git 桌面客户端", "en": "StoneSVN · Open-source SVN and Git desktop client", "zh-TW": "StoneSVN · 開源 SVN 和 Git 桌面用戶端", "ja": "StoneSVN · オープンソースの SVN・Git クライアント", "ko": "StoneSVN · 오픈 소스 SVN 및 Git 데스크톱 클라이언트"};
 const escape=value=>value.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 const alternates=languages.map(lang=>`<link rel="alternate" hreflang="${lang}" href="${origin}/${lang}/">`).join('\n')+`\n<link rel="alternate" hreflang="x-default" href="${origin}/en/">`;
 function render(lang){
@@ -66,6 +66,12 @@ function render(lang){
   html=html.replace(/(data-release-link href=")[^"]*(")/g,`$1${escape(release.url)}$2`);
   html=html.replace(/(\/assets\/screenshots\/[^" ]+\.png)/g,`$1?v=${screenshotVersion}`);
   html=html.replace('id="workspace"',`id="workspace" data-release="${screenshotVersion}"`);
+  // The 1.7 landing page has a separate, localized Git workspace demo.
+  if(release.tag==='v1.7.0'){
+   const workspaceImage=/<img id="workspace"[^>]+>/;
+   const demoBase=`/assets/git-demo-1.7.0/${lang}-workspace`;
+   html=html.replace(workspaceImage,image=>`<picture><source id="git-demo" data-base="${demoBase}" srcset="${demoBase}-light.png?v=${screenshotVersion}">${image}</picture>`);
+  }
  }
  if(lang==='en')html=html.replace('</main>',`${guideSection}</main>`);
  return html;
