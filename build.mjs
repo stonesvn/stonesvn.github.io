@@ -40,6 +40,7 @@ function render(lang){
   .replace(/<title>.*?<\/title>/,`<title>${escape(titles[lang])}</title>`)
   .replace(/<meta property="og:title" content="[^"]*">/,`<meta property="og:title" content="${escape(titles[lang])}">`)
   .replaceAll('href="assets/','href="/assets/').replaceAll('src="assets/','src="/assets/')
+  .replace('/assets/stash-1.7.0/zh-CN.png', `/assets/stash-1.7.0/${lang}.png`)
   .replaceAll('/assets/workspace-light.png',`/assets/screenshots/${lang}-workspace-light.png`).replaceAll('/assets/properties.png',`/assets/screenshots/${lang}-properties.png`)
   .replace('href="style.css"','href="/style.css"').replace('src="script.js"','src="/script.js"')
   .replace(`value="${lang}"`,`value="${lang}" selected`)

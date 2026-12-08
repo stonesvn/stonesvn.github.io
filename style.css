@@ -38,3 +38,10 @@
  .release-content h3{font-size:19px;margin-bottom:12px}
  .release-content ul{font-size:13px}
 }
+
+.highlight-pair { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 48px; align-items: center; }
+.highlight-copy { display: grid; gap: 28px; }
+.highlight-copy h3 { margin: 0 0 8px; font-size: 24px; }
+.highlight-copy p { margin: 0; color: var(--muted); line-height: 1.65; }
+.highlight-pair img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 12px; }
+@media (max-width: 760px) { .highlight-pair { grid-template-columns: 1fr; gap: 24px; } }
