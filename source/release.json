@@ -1,48 +1,53 @@
 {
-  "tag": "v1.6.0",
-  "version": "1.6.0",
-  "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.6.0",
-  "publishedAt": "2026-12-07T04:38:47Z",
-  "sourceSha": "f62e40e9184898776e412e5d04197e2043370459",
+  "tag": "v1.7.0",
+  "version": "1.7.0",
+  "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.7.0",
+  "publishedAt": "2026-12-08T14:42:34Z",
+  "sourceSha": "d273ced932d9bcfed99b88d0e17a495e3daf5b25",
   "notes": {
     "en": {
-      "title": "Workspace groups and custom display names",
+      "title": "Git support in the shared SVN workspace",
       "items": [
-        "Organize working copies into single-level groups with saved collapse state, ordering, and menu-based moves.",
-        "Distinguish same-named folders using custom display names without renaming directories or changing SVN paths.",
-        "Search names and full paths; matching groups expand temporarily and existing working copies remain under Ungrouped."
+        "Open, clone and initialize Git repositories using the existing workspace, history, diff and Properties screens.",
+        "Commit selected files and upload in one action; retry failed uploads without duplicate commits or unrelated history.",
+        "Fetch and merge with local-change protection, conflict continue/abort and staging-aware stashes; install Git only when needed.",
+        "Show ignored files and directories in Properties without adding them to the commit change list."
       ]
     },
     "zh-CN": {
-      "title": "工作区分组与自定义显示名",
+      "title": "在共用工作区中支持 Git",
       "items": [
-        "支持单层分组、折叠记忆、排序和菜单移动，便于管理多个工作区。",
-        "自定义显示名可区分同名文件夹，不修改实际目录名称或 SVN 路径。",
-        "按名称和完整路径搜索，临时展开匹配分组；现有工作区保留在「未分组」。"
+        "沿用现有工作区、历史、差异和属性界面，支持打开、克隆与初始化 Git 仓库。",
+        "勾选文件后一次提交并上传，失败重试不重复提交或夹带额外历史。",
+        "更新保护本地修改，支持冲突继续与中止及保留暂存分界的贮藏；按需安装 Git。",
+        "属性树显示被忽略的文件和目录，不将其加入提交变更列表。"
       ]
     },
     "zh-TW": {
-      "title": "工作區群組與自訂顯示名稱",
+      "title": "在共用工作區中支援 Git",
       "items": [
-        "支援單層群組、摺疊記憶、排序及選單移動，方便管理多個工作區。",
-        "自訂顯示名稱可區分同名資料夾，不修改實際目錄名稱或 SVN 路徑。",
-        "依名稱與完整路徑搜尋，暫時展開符合的群組；現有工作區保留於「未分組」。"
+        "沿用現有工作區、歷史、差異和屬性介面，支援開啟、複製與初始化 Git 儲存庫。",
+        "選取檔案後一次提交並上傳，失敗重試不重複提交或夾帶額外歷史。",
+        "更新保護本機修改，支援衝突繼續與中止及保留暫存分界的貯藏；按需安裝 Git。",
+        "屬性樹顯示被忽略的檔案和目錄，不將其加入提交變更清單。"
       ]
     },
     "ja": {
-      "title": "作業コピーのグループと表示名",
+      "title": "共通の作業画面で Git に対応",
       "items": [
-        "単一階層のグループで作業コピーを整理し、開閉状態の保存、並べ替え、メニューからの移動に対応。",
-        "表示名を設定して同名フォルダーのプロジェクトを区別。実際のフォルダー名や SVN パスは変更しません。",
-        "名前とフルパスで検索し、一致するグループを一時的に展開。既存の作業コピーは未分類に保持します。"
+        "既存の作業画面、履歴、差分、プロパティで Git リポジトリを開き、クローンまたは初期化。",
+        "選択ファイルを一度にコミットして送信。失敗時もコミットの重複や無関係な履歴の送信を防止。",
+        "ローカル変更を保護して取得・マージし、競合の続行・中止とステージ状態を保持するスタッシュに対応。Git は必要時に導入。",
+        "プロパティのツリーに無視されたファイルとフォルダーを表示し、コミット対象の変更一覧には含めません。"
       ]
     },
     "ko": {
-      "title": "작업 사본 그룹 및 사용자 지정 표시 이름",
+      "title": "공통 작업 화면에서 Git 지원",
       "items": [
-        "단일 단계 그룹으로 작업 사본을 정리하고 접기 상태 저장, 순서 변경 및 메뉴 이동을 지원합니다.",
-        "표시 이름으로 같은 이름의 폴더를 구분하며 실제 폴더 이름이나 SVN 경로는 변경하지 않습니다.",
-        "이름과 전체 경로를 검색하면 일치하는 그룹을 임시로 펼칩니다. 기존 작업 사본은 미분류에 유지됩니다."
+        "기존 작업 공간, 기록, 차이 및 속성 화면에서 Git 저장소 열기, 복제 및 초기화 지원.",
+        "선택한 파일을 한 번에 커밋하고 업로드하며, 실패 시 중복 커밋이나 관련 없는 기록 업로드 없이 재시도.",
+        "로컬 변경을 보호하는 가져오기와 병합, 충돌 계속·중단, 스테이징 상태를 보존하는 보관 지원. Git은 필요할 때 설치.",
+        "속성 트리에 무시된 파일과 디렉터리를 표시하며 커밋 변경 목록에는 포함하지 않습니다."
       ]
     }
   }
