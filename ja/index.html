@@ -45,21 +45,20 @@
 <p class="caption">実際のアプリ画面 · 架空のプロジェクトとサンプルデータ</p>
 </section>
 <section class="section container highlight-pair" id="features">
-<div class="highlight-copy">
 <article><h3>今回は、このファイルだけ。</h3><p>差分を確認したら、ファイルを選んでコミット。Git ならプッシュまで一度にできます。</p></article>
-<article><h3>まだ書きかけ？ その部分はひとまず保留。</h3><p>同じファイルの中でも、書きかけの変更だけスタッシュ。残りはそのままコミットできます。</p></article>
+<article class="stash-highlight"><h3>まだ書きかけ？ その部分はひとまず保留。</h3><p>同じファイルの中でも、書きかけの変更だけスタッシュ。残りはそのままコミットできます。</p>
+<a class="stash-image" href="/assets/stash-1.7.0/ja.png"><img src="/assets/stash-1.7.0/ja.png" width="1032" height="284" loading="lazy" alt="ひとつのファイルにある変更のうち、片方だけをスタッシュ対象に選択"></a>
+</article>
 <article><h3>別のプロジェクトに寄って、また続きから。</h3><p>戻ってくれば、書きかけのコミットメッセージも、ファイルのチェックもそのままです。</p></article>
-</div>
-<img src="/assets/stash-1.7.0/ja.png" width="1032" height="284" loading="lazy" alt="ひとつのファイルにある変更のうち、片方だけをスタッシュ対象に選択">
 </section>
 <section class="ignore-section container" id="ignore-rules"><div class="ignore-copy"><h2>ログの除外は、一度だけ。</h2><p class="ignore-intro">共通の除外ルールに *.log を追加すれば、ほかの SVN 作業コピーでもログを除外できます。</p><a class="text-link" href="https://github.com/firzen/StoneSVN/blob/main/README.md#global-ignore-rules">共通の除外ルールについて ↗</a></div><div class="ignore-example"><div class="rule-header"><span>共通ルールの設定例</span><span class="rule-badge">すべての作業コピー</span></div><div class="rule-row"><code>.DS_Store</code><span>Mac のシステムファイルを除外</span></div><div class="rule-row"><code>*.log</code><span>すべての階層のログを除外</span></div><div class="rule-row"><code>**/node_modules</code><span>依存関係のフォルダーごと除外</span></div><p class="rule-footnote">名前、パス、ワイルドカードに対応。StoneSVN がローカルで適用し、リポジトリの SVN 除外属性は変更しません。</p></div></section>
 <section class="section container" id="workflow"><div class="features">
 <article><h3>プッシュに失敗？ そのまま再送。</h3><p>コミットはローカルに保存済み。やり直すのはプッシュだけです。</p></article>
 <article><h3>競合したら、両方を見比べて。</h3><p>エディターで双方の変更を見比べて解決したら、Git のマージを続けられます。</p></article>
 <article><h3>あの変更分だけ、取り出したい？</h3><p>SVN のタイムラインでコミットを選べば、変更したファイルを元のフォルダー構成で書き出せます。</p></article>
-</div><p class="maintenance-note"><a class="text-link" data-release-link href="https://github.com/firzen/StoneSVN/releases/tag/v1.7.0">最新のリリースノート ↗</a></p>
+</div>
 </section>
-<section class="detail-wrap"><div class="container detail"><div><p class="eyebrow">THE DETAILS MATTER</p><h2>ファイルの経緯も、<br>すぐ目の前に。</h2><p>プロジェクトツリーの参照、ファイル検索、SVN 属性の編集、タイムラインでの過去の差分確認。日々のメンテナンスを一か所で行えます。</p><ul><li>作成者・キーワード・日付で履歴を絞り込み</li><li>ファイル履歴を参照し、リビジョン間の差分を比較</li><li>.svn を含めずに作業コピーの内容を書き出し</li><li>すべての作業コピーに共通のファイルフィルターを設定</li></ul><a class="text-link" href="https://github.com/firzen/StoneSVN/blob/main/docs/user-guide.md">ユーザーガイドを見る <span aria-hidden="true">↗</span></a></div><figure><img src="/assets/screenshots/ja-properties.png?v=d273ced932d9bcfed99b88d0e17a495e3daf5b25" alt="ファイルツリー、ファイル情報、SVN 属性の編集画面" width="1440" height="900" loading="lazy"><figcaption>ファイル参照と属性管理 · サンプルデータ</figcaption></figure></div></section>
+<section class="detail-wrap"><div class="container detail"><div><p class="eyebrow">THE DETAILS MATTER</p><h2>ファイルの経緯も、<br>すぐ目の前に。</h2><p>プロジェクトツリーの参照、ファイル検索、SVN 属性の編集、タイムラインでの過去の差分確認。日々のメンテナンスを一か所で行えます。</p><ul><li>作成者・キーワード・日付で履歴を絞り込み</li><li>ファイル履歴を参照し、リビジョン間の差分を比較</li><li>.svn を含めずに作業コピーの内容を書き出し</li></ul><a class="text-link" href="https://github.com/firzen/StoneSVN/blob/main/docs/user-guide.md">ユーザーガイドを見る <span aria-hidden="true">↗</span></a></div><figure><img src="/assets/screenshots/ja-properties.png?v=d273ced932d9bcfed99b88d0e17a495e3daf5b25" alt="ファイルツリー、ファイル情報、SVN 属性の編集画面" width="1440" height="900" loading="lazy"><figcaption>ファイル参照と属性管理 · サンプルデータ</figcaption></figure></div></section>
 <section class="section container downloads" id="download"><div class="section-heading centered"><p class="eyebrow">MAKE YOURSELF AT HOME</p><h2>あなたの OS に、あなたの作業環境を。</h2><p>どのプラットフォームでも、同じ StoneSVN。<br>無料で使えるオープンソース。</p></div><div class="download-grid">
 <article class="download-card"><div class="os-icon" aria-hidden="true">⌘</div><h3>macOS</h3><p>Mac のチップに合ったバージョンを選択</p><a class="button primary" data-release-asset="mac-arm" href="https://github.com/firzen/StoneSVN/releases/latest">Apple シリコン <span>↓ .dmg</span></a><a class="button secondary" data-release-asset="mac-intel" href="https://github.com/firzen/StoneSVN/releases/latest">Intel <span>↓ .dmg</span></a><small>「この Mac について」でチップを確認</small></article>
 <article class="download-card"><div class="os-icon windows" aria-hidden="true">⊞</div><h3>Windows</h3><p>x64 デバイス向け</p><a class="button primary" data-release-asset="windows-exe" href="https://github.com/firzen/StoneSVN/releases/latest">インストーラー <span>↓ .exe</span></a><a class="button secondary" data-release-asset="windows-msi" href="https://github.com/firzen/StoneSVN/releases/latest">MSI パッケージ <span>↓ .msi</span></a><small>SVN を同梱。別途インストールは不要</small></article>

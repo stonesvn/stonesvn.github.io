@@ -45,21 +45,20 @@
 <p class="caption">真實應用介面 · 截圖使用虛構專案與範例資料</p>
 </section>
 <section class="section container highlight-pair" id="features">
-<div class="highlight-copy">
 <article><h3>這次，就交這幾個。</h3><p>看過差異，勾好檔案再提交。用 Git 時，提交和推送也能一起完成。</p></article>
-<article><h3>寫到一半？這幾段先放著。</h3><p>同一個檔案裡，選幾段還在改的程式碼先貯藏起來，其他改動照常提交。</p></article>
+<article class="stash-highlight"><h3>寫到一半？這幾段先放著。</h3><p>同一個檔案裡，選幾段還在改的程式碼先貯藏起來，其他改動照常提交。</p>
+<a class="stash-image" href="/assets/stash-1.7.0/zh-TW.png"><img src="/assets/stash-1.7.0/zh-TW.png" width="1032" height="284" loading="lazy" alt="同一個檔案有兩處修改，只勾選其中一處貯藏"></a>
+</article>
 <article><h3>換個專案，回來接著寫。</h3><p>切回來時，寫到一半的提交訊息、剛勾好的檔案，都還在。</p></article>
-</div>
-<img src="/assets/stash-1.7.0/zh-TW.png" width="1032" height="284" loading="lazy" alt="同一個檔案有兩處修改，只勾選其中一處貯藏">
 </section>
 <section class="ignore-section container" id="ignore-rules"><div class="ignore-copy"><h2>這些日誌，忽略一次就夠了。</h2><p class="ignore-intro">把 *.log 加進全域規則，其他 SVN 工作副本也會一起過濾。</p><a class="text-link" href="https://github.com/firzen/StoneSVN/blob/main/README.md#global-ignore-rules">了解全域忽略規則 ↗</a></div><div class="ignore-example"><div class="rule-header"><span>全域規則範例</span><span class="rule-badge">所有工作副本</span></div><div class="rule-row"><code>.DS_Store</code><span>忽略 Mac 系統檔案</span></div><div class="rule-row"><code>*.log</code><span>忽略各層級的日誌檔案</span></div><div class="rule-row"><code>**/node_modules</code><span>忽略相依套件目錄及其內容</span></div><p class="rule-footnote">支援檔案名稱、路徑和萬用字元。規則由 StoneSVN 在本機套用，不會修改儲存庫的 SVN 忽略屬性。</p></div></section>
 <section class="section container" id="workflow"><div class="features">
 <article><h3>推送沒成功？再推一次就好。</h3><p>Git 本機提交已經存好了。重試就會接著推送，省去重新提交這一步。</p></article>
 <article><h3>有衝突？兩邊攤開看。</h3><p>在編輯器裡比對兩邊的改動，處理好再繼續合併。</p></article>
 <article><h3>想把這次改的檔案帶走？</h3><p>在 SVN 時間軸選取一次提交，就能按原來的目錄結構匯出改過的檔案。</p></article>
-</div><p class="maintenance-note"><a class="text-link" data-release-link href="https://github.com/firzen/StoneSVN/releases/tag/v1.7.0">查看最新版本更新說明 ↗</a></p>
+</div>
 </section>
-<section class="detail-wrap"><div class="container detail"><div><p class="eyebrow">THE DETAILS MATTER</p><h2>檔案的來龍去脈，<br>也在眼前。</h2><p>瀏覽專案檔案樹、搜尋檔案、編輯 SVN 屬性，或沿著提交時間軸檢視歷史差異。日常維護，不必來回尋找入口。</p><ul><li>依作者、關鍵字和日期篩選提交歷史</li><li>瀏覽檔案歷史，比較版本間的差異</li><li>匯出不含 .svn 的工作副本內容</li><li>統一設定所有工作副本的檔案過濾規則</li></ul><a class="text-link" href="https://github.com/firzen/StoneSVN/blob/main/docs/user-guide.md">探索使用手冊 <span aria-hidden="true">↗</span></a></div><figure><img src="/assets/screenshots/zh-TW-properties.png?v=d273ced932d9bcfed99b88d0e17a495e3daf5b25" alt="StoneSVN 屬性頁，顯示檔案樹、檔案資訊和 SVN 屬性編輯" width="1440" height="900" loading="lazy"><figcaption>檔案瀏覽與屬性管理 · 範例資料</figcaption></figure></div></section>
+<section class="detail-wrap"><div class="container detail"><div><p class="eyebrow">THE DETAILS MATTER</p><h2>檔案的來龍去脈，<br>也在眼前。</h2><p>瀏覽專案檔案樹、搜尋檔案、編輯 SVN 屬性，或沿著提交時間軸檢視歷史差異。日常維護，不必來回尋找入口。</p><ul><li>依作者、關鍵字和日期篩選提交歷史</li><li>瀏覽檔案歷史，比較版本間的差異</li><li>匯出不含 .svn 的工作副本內容</li></ul><a class="text-link" href="https://github.com/firzen/StoneSVN/blob/main/docs/user-guide.md">探索使用手冊 <span aria-hidden="true">↗</span></a></div><figure><img src="/assets/screenshots/zh-TW-properties.png?v=d273ced932d9bcfed99b88d0e17a495e3daf5b25" alt="StoneSVN 屬性頁，顯示檔案樹、檔案資訊和 SVN 屬性編輯" width="1440" height="900" loading="lazy"><figcaption>檔案瀏覽與屬性管理 · 範例資料</figcaption></figure></div></section>
 <section class="section container downloads" id="download"><div class="section-heading centered"><p class="eyebrow">MAKE YOURSELF AT HOME</p><h2>你的系統，你的工作台。</h2><p>同一個 StoneSVN，陪你在不同平台上工作。<br>免費使用，原始碼開放。</p></div><div class="download-grid">
 <article class="download-card"><div class="os-icon" aria-hidden="true">⌘</div><h3>macOS</h3><p>為你的 Mac 選擇對應晶片版本</p><a class="button primary" data-release-asset="mac-arm" href="https://github.com/firzen/StoneSVN/releases/latest">Apple 晶片 <span>↓ .dmg</span></a><a class="button secondary" data-release-asset="mac-intel" href="https://github.com/firzen/StoneSVN/releases/latest">Intel 晶片 <span>↓ .dmg</span></a><small>在「關於這台 Mac」中查看晶片類型</small></article>
 <article class="download-card"><div class="os-icon windows" aria-hidden="true">⊞</div><h3>Windows</h3><p>適用於 x64 裝置</p><a class="button primary" data-release-asset="windows-exe" href="https://github.com/firzen/StoneSVN/releases/latest">下載安裝程式 <span>↓ .exe</span></a><a class="button secondary" data-release-asset="windows-msi" href="https://github.com/firzen/StoneSVN/releases/latest">下載 MSI 安裝套件 <span>↓ .msi</span></a><small>安裝套件已內建 SVN，無需另外安裝</small></article>

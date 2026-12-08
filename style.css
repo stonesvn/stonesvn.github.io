@@ -39,9 +39,50 @@
  .release-content ul{font-size:13px}
 }
 
-.highlight-pair { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 48px; align-items: center; }
-.highlight-copy { display: grid; gap: 28px; }
-.highlight-copy h3 { margin: 0 0 8px; font-size: 24px; }
-.highlight-copy p { margin: 0; color: var(--muted); line-height: 1.65; }
-.highlight-pair img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 12px; }
-@media (max-width: 760px) { .highlight-pair { grid-template-columns: 1fr; gap: 24px; } }
+.hero .release { margin-bottom: 14px; }
+.hero .caption { margin-bottom: 0; }
+
+.highlight-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 16px;
+  padding-block: 36px 20px;
+}
+.highlight-pair article {
+  min-width: 0;
+  padding: clamp(18px, 2vw, 28px);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: white;
+}
+.highlight-pair .stash-highlight {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  background: #edf3f7;
+}
+.highlight-pair h3 { margin: 0 0 6px; font-size: clamp(19px, 2vw, 25px); line-height: 1.35; }
+.highlight-pair p { margin: 0; color: var(--muted); line-height: 1.6; }
+.stash-image { display: block; margin-top: 16px; cursor: zoom-in; }
+.stash-image img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; }
+
+#ignore-rules { padding-block: 28px; gap: clamp(24px, 4vw, 56px); }
+#ignore-rules h2 { font-size: clamp(24px, 2.4vw, 32px); }
+#ignore-rules .ignore-intro { margin-block: 10px; }
+#ignore-rules .rule-row { padding-block: 10px; }
+
+#workflow { padding-block: 28px 42px; }
+#workflow .features { margin-top: 0; gap: 24px; }
+#workflow article { padding-top: 12px; }
+#workflow h3 { margin: 0 0 6px; }
+#workflow p { line-height: 1.7; }
+
+.detail figure { width: 100%; min-width: 0; }
+.detail figure img { display: block; width: 100%; height: auto; }
+
+@media (max-width: 760px) {
+  .highlight-pair { grid-template-columns: 1fr; gap: 10px; padding-block: 24px 12px; }
+  .highlight-pair .stash-highlight { grid-column: auto; grid-row: auto; }
+  #ignore-rules { grid-template-columns: 1fr; padding-block: 20px; gap: 16px; }
+  #workflow { padding-block: 18px 28px; }
+  #workflow .features { grid-template-columns: 1fr; gap: 16px; }
+}
