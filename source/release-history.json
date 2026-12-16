@@ -1,5 +1,53 @@
 [
   {
+    "tag": "v1.8.0",
+    "version": "1.8.0",
+    "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.8.0",
+    "publishedAt": "2026-12-16T05:59:25Z",
+    "notes": {
+      "en": {
+        "title": "Side-by-side file comparison",
+        "items": [
+          "Compare complete files in synchronized panes or switch to the unified patch. Choose your default in Settings → Appearance.",
+          "Deleted text is red and added text is green. Darker highlights show changes within a line.",
+          "Press ← or → in the comparison to jump to the previous or next change. Search and copy the full patch. Large files use on-demand highlighting and smoother scrolling."
+        ]
+      },
+      "zh-CN": {
+        "title": "新增左右文件对比",
+        "items": [
+          "左右视图同步滚动，展示两版完整文件。可切换到统一视图查看补丁，在设置的外观选项中指定默认视图。",
+          "删除用红色，新增用绿色，行内变化用同色加深标出。",
+          "在对比区按 ← 或 → 跳到上一处或下一处差异。支持搜索和复制完整补丁。大文件按需高亮，滚动更流畅。"
+        ]
+      },
+      "zh-TW": {
+        "title": "新增左右檔案比較",
+        "items": [
+          "左右檢視同步捲動，顯示兩版完整檔案。可切換至統一檢視查看修補檔，並在外觀設定中選擇預設檢視。",
+          "刪除以紅色顯示，新增以綠色顯示，行內變更以較深的同色標示。",
+          "在比較區按 ← 或 → 跳至上一處或下一處差異。支援搜尋及複製完整修補檔。大型檔案按需套用語法醒目提示，捲動更流暢。"
+        ]
+      },
+      "ja": {
+        "title": "ファイルの左右比較",
+        "items": [
+          "両方のファイルを同期スクロールで比較できます。統合表示への切り替えや、外観設定での既定表示の選択も可能です。",
+          "削除は赤、追加は緑で表示し、行内の変更箇所を濃い色で示します。",
+          "比較画面で ← または → を押すと、前後の変更箇所に移動できます。検索と差分全体のコピーに対応し、大きなファイルでもスクロールが滑らかになりました。"
+        ]
+      },
+      "ko": {
+        "title": "파일 나란히 비교",
+        "items": [
+          "두 파일 전체를 동기화된 스크롤로 비교하거나 통합 보기로 전환할 수 있습니다. 모양 설정에서 기본 보기를 선택하세요.",
+          "삭제는 빨간색, 추가는 초록색으로 표시하고 줄 안의 변경 부분은 더 진하게 강조합니다.",
+          "비교 영역에서 ← 또는 → 키로 이전 또는 다음 변경 위치로 이동할 수 있습니다. 검색과 전체 차이 복사를 지원하며 큰 파일에서도 스크롤이 더 부드러워졌습니다."
+        ]
+      }
+    }
+  },
+  {
     "tag": "v1.7.0",
     "version": "1.7.0",
     "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.7.0",
@@ -192,59 +240,6 @@
           "속성과 동일한 아이콘과 글꼴로 대화상자에서 원격 디렉터리와 파일을 탐색합니다.",
           "디렉터리를 확인하면 URL이 갱신됩니다. 두 번 클릭하여 펼치거나 접으며 기본 선택은 전체 프로젝트입니다.",
           "여러 로그 배치에서 중복 없는 최근 커밋 메시지를 수집합니다."
-        ]
-      }
-    }
-  },
-  {
-    "tag": "v1.4.0",
-    "version": "1.4.0",
-    "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.4.0",
-    "publishedAt": "2026-11-25T08:17:27Z",
-    "notes": {
-      "en": {
-        "title": "Export a revision's changes from the timeline",
-        "items": [
-          "Open a commit in Timeline and export only the paths changed in that revision, with repository-relative folders and file contents from the selected version.",
-          "Added or replaced nodes are exported in full; modified files and property-only directories keep that revision's state, while deletions, externals, and .svn metadata are skipped.",
-          "Choose a new destination in the existing save dialog. Existing folders are not overwritten and exports inside the working copy are rejected.",
-          "Large exports get a longer timeout and reuse in-app authentication and TLS prompts; failed exports remove incomplete directories without changing the working copy."
-        ]
-      },
-      "zh-CN": {
-        "title": "从时间线导出指定版本的变更",
-        "items": [
-          "在时间线打开提交记录，仅导出该版本涉及的路径；保留仓库相对目录结构，文件内容取自所选版本。",
-          "新增或替换的节点会完整导出，修改的文件与仅修改属性的目录保留该版本状态；已删除路径、外部引用和 .svn 元数据不会导出。",
-          "沿用现有保存对话框选择新目录；不会覆盖已有目录，也不允许导出到当前工作区内。",
-          "大仓库导出使用更长超时，并复用应用内的账号认证与 TLS 提示；失败时清理不完整目录，不改动工作副本。"
-        ]
-      },
-      "zh-TW": {
-        "title": "從時間軸匯出指定版本的變更",
-        "items": [
-          "在時間軸開啟提交記錄，僅匯出該版本涉及的路徑；保留儲存庫相對目錄結構，檔案內容取自所選版本。",
-          "新增或替換的節點會完整匯出，修改的檔案與僅修改屬性的目錄保留該版本狀態；已刪除路徑、外部參考與 .svn 中繼資料不會匯出。",
-          "沿用現存儲存對話方塊選擇新目錄；不會覆蓋已有目錄，也不允許匯出到目前工作區內。",
-          "大型儲存庫匯出使用更長逾時，並沿用應用程式內的帳號驗證與 TLS 提示；失敗時清除不完整目錄，不變動工作副本。"
-        ]
-      },
-      "ja": {
-        "title": "タイムラインから指定リビジョンの変更を書き出し",
-        "items": [
-          "タイムラインでコミットを開くと、そのリビジョンで変更されたパスのみを書き出せます。リポジトリ内の相対ディレクトリ構造を保持し、内容は選択したリビジョンのものを使用します。",
-          "追加・置換されたファイルやディレクトリは再帰的に書き出されます。変更ファイルとプロパティのみ変更されたディレクトリはそのリビジョンの状態で書き出され、削除済みパス、externals、.svn メタデータは対象外です。",
-          "既存の保存ダイアログで新しい宛先を選択します。既存ディレクトリは上書きされず、作業コピー内の宛先は拒否されます。",
-          "大規模な書き出しではタイムアウトを延長し、アプリ内の認証と TLS のプロンプトを再利用します。失敗時は不完全なディレクトリを削除し、作業コピーは変更しません。"
-        ]
-      },
-      "ko": {
-        "title": "타임라인에서 지정한 리비전의 변경 내용 내보내기",
-        "items": [
-          "타임라인에서 커밋을 열면 해당 리비전에서 변경된 경로만 내보낼 수 있습니다. 저장소 상대 디렉터리 구조를 유지하며 파일 내용은 선택한 리비전에서 가져옵니다.",
-          "추가되거나 대체된 노드는 전체를 내보냅니다. 수정된 파일과 속성만 변경된 디렉터리는 해당 리비전 상태로 내보내고, 삭제된 경로·externals·.svn 메타데이터는 제외합니다.",
-          "기존 저장 대화상자에서 새 대상을 선택합니다. 기존 디렉터리는 덮어쓰지 않으며 작업 사본 내부로의 내보내기는 거부됩니다.",
-          "큰 저장소에서는 제한 시간을 늘리고 앱 내 인증 및 TLS 프롬프트를 재사용합니다. 실패 시 불완전한 디렉터리를 정리하며 작업 사본은 변경하지 않습니다."
         ]
       }
     }

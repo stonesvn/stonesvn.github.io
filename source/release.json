@@ -1,53 +1,48 @@
 {
-  "tag": "v1.7.0",
-  "version": "1.7.0",
-  "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.7.0",
-  "publishedAt": "2026-12-08T14:42:34Z",
-  "sourceSha": "d273ced932d9bcfed99b88d0e17a495e3daf5b25",
+  "tag": "v1.8.0",
+  "version": "1.8.0",
+  "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.8.0",
+  "publishedAt": "2026-12-16T05:59:25Z",
+  "sourceSha": "fcd4b6a4dbe52ea35a33fec7a61e3c2438fa4717",
   "notes": {
     "en": {
-      "title": "Git support in the shared SVN workspace",
+      "title": "Side-by-side file comparison",
       "items": [
-        "Open, clone and initialize Git repositories using the existing workspace, history, diff and Properties screens.",
-        "Commit selected files and upload in one action; retry failed uploads without duplicate commits or unrelated history.",
-        "Fetch and merge with local-change protection, conflict continue/abort and staging-aware stashes; install Git only when needed.",
-        "Show ignored files and directories in Properties without adding them to the commit change list."
+        "Compare complete files in synchronized panes or switch to the unified patch. Choose your default in Settings → Appearance.",
+        "Deleted text is red and added text is green. Darker highlights show changes within a line.",
+        "Press ← or → in the comparison to jump to the previous or next change. Search and copy the full patch. Large files use on-demand highlighting and smoother scrolling."
       ]
     },
     "zh-CN": {
-      "title": "在共用工作区中支持 Git",
+      "title": "新增左右文件对比",
       "items": [
-        "沿用现有工作区、历史、差异和属性界面，支持打开、克隆与初始化 Git 仓库。",
-        "勾选文件后一次提交并上传，失败重试不重复提交或夹带额外历史。",
-        "更新保护本地修改，支持冲突继续与中止及保留暂存分界的贮藏；按需安装 Git。",
-        "属性树显示被忽略的文件和目录，不将其加入提交变更列表。"
+        "左右视图同步滚动，展示两版完整文件。可切换到统一视图查看补丁，在设置的外观选项中指定默认视图。",
+        "删除用红色，新增用绿色，行内变化用同色加深标出。",
+        "在对比区按 ← 或 → 跳到上一处或下一处差异。支持搜索和复制完整补丁。大文件按需高亮，滚动更流畅。"
       ]
     },
     "zh-TW": {
-      "title": "在共用工作區中支援 Git",
+      "title": "新增左右檔案比較",
       "items": [
-        "沿用現有工作區、歷史、差異和屬性介面，支援開啟、複製與初始化 Git 儲存庫。",
-        "選取檔案後一次提交並上傳，失敗重試不重複提交或夾帶額外歷史。",
-        "更新保護本機修改，支援衝突繼續與中止及保留暫存分界的貯藏；按需安裝 Git。",
-        "屬性樹顯示被忽略的檔案和目錄，不將其加入提交變更清單。"
+        "左右檢視同步捲動，顯示兩版完整檔案。可切換至統一檢視查看修補檔，並在外觀設定中選擇預設檢視。",
+        "刪除以紅色顯示，新增以綠色顯示，行內變更以較深的同色標示。",
+        "在比較區按 ← 或 → 跳至上一處或下一處差異。支援搜尋及複製完整修補檔。大型檔案按需套用語法醒目提示，捲動更流暢。"
       ]
     },
     "ja": {
-      "title": "共通の作業画面で Git に対応",
+      "title": "ファイルの左右比較",
       "items": [
-        "既存の作業画面、履歴、差分、プロパティで Git リポジトリを開き、クローンまたは初期化。",
-        "選択ファイルを一度にコミットして送信。失敗時もコミットの重複や無関係な履歴の送信を防止。",
-        "ローカル変更を保護して取得・マージし、競合の続行・中止とステージ状態を保持するスタッシュに対応。Git は必要時に導入。",
-        "プロパティのツリーに無視されたファイルとフォルダーを表示し、コミット対象の変更一覧には含めません。"
+        "両方のファイルを同期スクロールで比較できます。統合表示への切り替えや、外観設定での既定表示の選択も可能です。",
+        "削除は赤、追加は緑で表示し、行内の変更箇所を濃い色で示します。",
+        "比較画面で ← または → を押すと、前後の変更箇所に移動できます。検索と差分全体のコピーに対応し、大きなファイルでもスクロールが滑らかになりました。"
       ]
     },
     "ko": {
-      "title": "공통 작업 화면에서 Git 지원",
+      "title": "파일 나란히 비교",
       "items": [
-        "기존 작업 공간, 기록, 차이 및 속성 화면에서 Git 저장소 열기, 복제 및 초기화 지원.",
-        "선택한 파일을 한 번에 커밋하고 업로드하며, 실패 시 중복 커밋이나 관련 없는 기록 업로드 없이 재시도.",
-        "로컬 변경을 보호하는 가져오기와 병합, 충돌 계속·중단, 스테이징 상태를 보존하는 보관 지원. Git은 필요할 때 설치.",
-        "속성 트리에 무시된 파일과 디렉터리를 표시하며 커밋 변경 목록에는 포함하지 않습니다."
+        "두 파일 전체를 동기화된 스크롤로 비교하거나 통합 보기로 전환할 수 있습니다. 모양 설정에서 기본 보기를 선택하세요.",
+        "삭제는 빨간색, 추가는 초록색으로 표시하고 줄 안의 변경 부분은 더 진하게 강조합니다.",
+        "비교 영역에서 ← 또는 → 키로 이전 또는 다음 변경 위치로 이동할 수 있습니다. 검색과 전체 차이 복사를 지원하며 큰 파일에서도 스크롤이 더 부드러워졌습니다."
       ]
     }
   }
