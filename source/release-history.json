@@ -1,5 +1,48 @@
 [
   {
+    "tag": "v1.8.1",
+    "version": "1.8.1",
+    "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.8.1",
+    "publishedAt": "2026-12-16T11:00:44Z",
+    "notes": {
+      "en": {
+        "title": "Update conflict reporting fixes",
+        "items": [
+          "Updates warn when conflicts remain.",
+          "Ignore rules no longer hide conflicts; existing conflicts appear in update results."
+        ]
+      },
+      "zh-CN": {
+        "title": "修复更新冲突提示",
+        "items": [
+          "仍有冲突时显示警告，不再提示更新成功。",
+          "忽略规则不再隐藏冲突，更新结果补充显示已有冲突。"
+        ]
+      },
+      "zh-TW": {
+        "title": "修正更新衝突提示",
+        "items": [
+          "仍有衝突時顯示警告，不再提示更新成功。",
+          "忽略規則不再隱藏衝突，更新結果補充顯示既有衝突。"
+        ]
+      },
+      "ja": {
+        "title": "更新時の競合表示を修正",
+        "items": [
+          "競合が残っている場合、更新成功ではなく警告を表示します。",
+          "無視ルールで競合を非表示にせず、既存の競合も更新結果に表示します。"
+        ]
+      },
+      "ko": {
+        "title": "업데이트 충돌 표시 수정",
+        "items": [
+          "충돌이 남아 있으면 업데이트 성공 대신 경고를 표시합니다.",
+          "무시 규칙이 충돌을 숨기지 않으며 기존 충돌도 업데이트 결과에 표시합니다."
+        ]
+      }
+    }
+  },
+  {
     "tag": "v1.8.0",
     "version": "1.8.0",
     "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.8.0",
@@ -192,54 +235,6 @@
           "현지화된 체크아웃 오류를 올바르게 표시하고 실행 중 양식 변경과 중복 작업을 방지합니다.",
           "체크아웃, 업데이트, 커밋 및 연결 확인에 상태, 경과 시간과 취소 기능을 표시합니다.",
           "취소 후 입력을 유지하고 작업 사본 상태를 새로 고칩니다. 완료된 변경은 되돌리지 않으므로 다시 커밋하기 전에 로그를 확인하세요."
-        ]
-      }
-    }
-  },
-  {
-    "tag": "v1.5.0",
-    "version": "1.5.0",
-    "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.5.0",
-    "publishedAt": "2026-11-27T09:21:38Z",
-    "notes": {
-      "en": {
-        "title": "Browse remote files before checkout",
-        "items": [
-          "Browse directories and files in a dialog with familiar Properties icons and typography.",
-          "Choose a directory to update the checkout URL; double-click to expand or collapse. The entire entered project is selected by default.",
-          "Recent commit messages are deduplicated across log batches."
-        ]
-      },
-      "zh-CN": {
-        "title": "检出前浏览远程文件树",
-        "items": [
-          "弹窗浏览远程目录和文件，沿用属性文件树的图标与字体。",
-          "确认目录后直接更新检出 URL；双击目录展开或收起，默认选择整个项目。",
-          "跨日志批次收集不重复的最近提交消息。"
-        ]
-      },
-      "zh-TW": {
-        "title": "簽出前瀏覽遠端檔案樹",
-        "items": [
-          "在對話方塊瀏覽遠端目錄與檔案，沿用屬性檔案樹的圖示與字型。",
-          "確認目錄後直接更新簽出 URL；雙擊目錄展開或收合，預設選取整個專案。",
-          "跨記錄批次收集不重複的最近提交訊息。"
-        ]
-      },
-      "ja": {
-        "title": "チェックアウト前にリモートファイルを参照",
-        "items": [
-          "プロパティと同じアイコンと書体で、ダイアログ内のディレクトリとファイルを参照できます。",
-          "ディレクトリを確定すると URL を更新します。ダブルクリックで展開・折りたたみでき、既定ではプロジェクト全体を選択します。",
-          "ログの複数バッチから重複しない最近のコミットメッセージを収集します。"
-        ]
-      },
-      "ko": {
-        "title": "체크아웃 전에 원격 파일 탐색",
-        "items": [
-          "속성과 동일한 아이콘과 글꼴로 대화상자에서 원격 디렉터리와 파일을 탐색합니다.",
-          "디렉터리를 확인하면 URL이 갱신됩니다. 두 번 클릭하여 펼치거나 접으며 기본 선택은 전체 프로젝트입니다.",
-          "여러 로그 배치에서 중복 없는 최근 커밋 메시지를 수집합니다."
         ]
       }
     }

@@ -1,48 +1,43 @@
 {
-  "tag": "v1.8.0",
-  "version": "1.8.0",
-  "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.8.0",
-  "publishedAt": "2026-12-16T05:59:25Z",
-  "sourceSha": "fcd4b6a4dbe52ea35a33fec7a61e3c2438fa4717",
+  "tag": "v1.8.1",
+  "version": "1.8.1",
+  "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.8.1",
+  "publishedAt": "2026-12-16T11:00:44Z",
+  "sourceSha": "d9efff22459831aaf790c711b9c19442b2ec6d1c",
   "notes": {
     "en": {
-      "title": "Side-by-side file comparison",
+      "title": "Update conflict reporting fixes",
       "items": [
-        "Compare complete files in synchronized panes or switch to the unified patch. Choose your default in Settings → Appearance.",
-        "Deleted text is red and added text is green. Darker highlights show changes within a line.",
-        "Press ← or → in the comparison to jump to the previous or next change. Search and copy the full patch. Large files use on-demand highlighting and smoother scrolling."
+        "Updates warn when conflicts remain.",
+        "Ignore rules no longer hide conflicts; existing conflicts appear in update results."
       ]
     },
     "zh-CN": {
-      "title": "新增左右文件对比",
+      "title": "修复更新冲突提示",
       "items": [
-        "左右视图同步滚动，展示两版完整文件。可切换到统一视图查看补丁，在设置的外观选项中指定默认视图。",
-        "删除用红色，新增用绿色，行内变化用同色加深标出。",
-        "在对比区按 ← 或 → 跳到上一处或下一处差异。支持搜索和复制完整补丁。大文件按需高亮，滚动更流畅。"
+        "仍有冲突时显示警告，不再提示更新成功。",
+        "忽略规则不再隐藏冲突，更新结果补充显示已有冲突。"
       ]
     },
     "zh-TW": {
-      "title": "新增左右檔案比較",
+      "title": "修正更新衝突提示",
       "items": [
-        "左右檢視同步捲動，顯示兩版完整檔案。可切換至統一檢視查看修補檔，並在外觀設定中選擇預設檢視。",
-        "刪除以紅色顯示，新增以綠色顯示，行內變更以較深的同色標示。",
-        "在比較區按 ← 或 → 跳至上一處或下一處差異。支援搜尋及複製完整修補檔。大型檔案按需套用語法醒目提示，捲動更流暢。"
+        "仍有衝突時顯示警告，不再提示更新成功。",
+        "忽略規則不再隱藏衝突，更新結果補充顯示既有衝突。"
       ]
     },
     "ja": {
-      "title": "ファイルの左右比較",
+      "title": "更新時の競合表示を修正",
       "items": [
-        "両方のファイルを同期スクロールで比較できます。統合表示への切り替えや、外観設定での既定表示の選択も可能です。",
-        "削除は赤、追加は緑で表示し、行内の変更箇所を濃い色で示します。",
-        "比較画面で ← または → を押すと、前後の変更箇所に移動できます。検索と差分全体のコピーに対応し、大きなファイルでもスクロールが滑らかになりました。"
+        "競合が残っている場合、更新成功ではなく警告を表示します。",
+        "無視ルールで競合を非表示にせず、既存の競合も更新結果に表示します。"
       ]
     },
     "ko": {
-      "title": "파일 나란히 비교",
+      "title": "업데이트 충돌 표시 수정",
       "items": [
-        "두 파일 전체를 동기화된 스크롤로 비교하거나 통합 보기로 전환할 수 있습니다. 모양 설정에서 기본 보기를 선택하세요.",
-        "삭제는 빨간색, 추가는 초록색으로 표시하고 줄 안의 변경 부분은 더 진하게 강조합니다.",
-        "비교 영역에서 ← 또는 → 키로 이전 또는 다음 변경 위치로 이동할 수 있습니다. 검색과 전체 차이 복사를 지원하며 큰 파일에서도 스크롤이 더 부드러워졌습니다."
+        "충돌이 남아 있으면 업데이트 성공 대신 경고를 표시합니다.",
+        "무시 규칙이 충돌을 숨기지 않으며 기존 충돌도 업데이트 결과에 표시합니다."
       ]
     }
   }
