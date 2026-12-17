@@ -1,43 +1,48 @@
 {
-  "tag": "v1.8.1",
-  "version": "1.8.1",
-  "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.8.1",
-  "publishedAt": "2026-12-16T11:00:44Z",
-  "sourceSha": "d9efff22459831aaf790c711b9c19442b2ec6d1c",
+  "tag": "v1.8.2",
+  "version": "1.8.2",
+  "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.8.2",
+  "publishedAt": "2026-12-17T03:45:23Z",
+  "sourceSha": "74942b5b98049d309926eefca93fad49dfa8653a",
   "notes": {
     "en": {
-      "title": "Update conflict reporting fixes",
+      "title": "Checkout recovery and macOS SQLite fixes",
       "items": [
-        "Updates warn when conflicts remain.",
-        "Ignore rules no longer hide conflicts; existing conflicts appear in update results."
+        "Large SVN checkouts no longer stop after two minutes.",
+        "Clean up locked working copies and retry checkout.",
+        "macOS SVN includes a private SQLite library."
       ]
     },
     "zh-CN": {
-      "title": "修复更新冲突提示",
+      "title": "修复检出恢复和 macOS SQLite",
       "items": [
-        "仍有冲突时显示警告，不再提示更新成功。",
-        "忽略规则不再隐藏冲突，更新结果补充显示已有冲突。"
+        "大型 SVN 检出不再因两分钟时限而中断。",
+        "工作副本锁定时可清理并重试检出。",
+        "macOS 内置 SVN 使用私有 SQLite 库。"
       ]
     },
     "zh-TW": {
-      "title": "修正更新衝突提示",
+      "title": "修正檢出復原與 macOS SQLite",
       "items": [
-        "仍有衝突時顯示警告，不再提示更新成功。",
-        "忽略規則不再隱藏衝突，更新結果補充顯示既有衝突。"
+        "大型 SVN 檢出不再因兩分鐘時限而中斷。",
+        "工作副本鎖定時可清理並重試檢出。",
+        "macOS 內建 SVN 使用私有 SQLite 程式庫。"
       ]
     },
     "ja": {
-      "title": "更新時の競合表示を修正",
+      "title": "チェックアウトの復旧と macOS SQLite の修正",
       "items": [
-        "競合が残っている場合、更新成功ではなく警告を表示します。",
-        "無視ルールで競合を非表示にせず、既存の競合も更新結果に表示します。"
+        "大規模な SVN チェックアウトの2分間の制限を撤廃。",
+        "作業コピーのロックをクリーンアップして再試行。",
+        "macOS の SVN に専用 SQLite ライブラリを同梱。"
       ]
     },
     "ko": {
-      "title": "업데이트 충돌 표시 수정",
+      "title": "체크아웃 복구 및 macOS SQLite 수정",
       "items": [
-        "충돌이 남아 있으면 업데이트 성공 대신 경고를 표시합니다.",
-        "무시 규칙이 충돌을 숨기지 않으며 기존 충돌도 업데이트 결과에 표시합니다."
+        "대규모 SVN 체크아웃의 2분 제한을 제거했습니다.",
+        "잠긴 작업 사본을 정리하고 체크아웃을 다시 시도합니다.",
+        "macOS SVN에 전용 SQLite 라이브러리를 포함합니다."
       ]
     }
   }
