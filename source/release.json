@@ -1,48 +1,43 @@
 {
-  "tag": "v1.8.2",
-  "version": "1.8.2",
-  "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.8.2",
-  "publishedAt": "2026-12-17T03:45:23Z",
-  "sourceSha": "74942b5b98049d309926eefca93fad49dfa8653a",
+  "tag": "v1.9.0",
+  "version": "1.9.0",
+  "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.9.0",
+  "publishedAt": "2026-12-17T05:00:04Z",
+  "sourceSha": "d14a6957354951d9fd0139db5b4ca44e151817ca",
   "notes": {
     "en": {
-      "title": "Checkout recovery and macOS SQLite fixes",
+      "title": "Finder integration and commit file sizes",
       "items": [
-        "Large SVN checkouts no longer stop after two minutes.",
-        "Clean up locked working copies and retry checkout.",
-        "macOS SVN includes a private SQLite library."
+        "Use Finder shortcuts and SVN status badges on macOS. Finder integration is off by default.",
+        "See local file sizes in the SVN commit list."
       ]
     },
     "zh-CN": {
-      "title": "修复检出恢复和 macOS SQLite",
+      "title": "Finder 集成和提交文件大小",
       "items": [
-        "大型 SVN 检出不再因两分钟时限而中断。",
-        "工作副本锁定时可清理并重试检出。",
-        "macOS 内置 SVN 使用私有 SQLite 库。"
+        "在 macOS Finder 中使用 SVN 右键菜单和状态图标。Finder 集成默认关闭。",
+        "在 SVN 提交列表中查看本地文件大小。"
       ]
     },
     "zh-TW": {
-      "title": "修正檢出復原與 macOS SQLite",
+      "title": "Finder 整合與提交檔案大小",
       "items": [
-        "大型 SVN 檢出不再因兩分鐘時限而中斷。",
-        "工作副本鎖定時可清理並重試檢出。",
-        "macOS 內建 SVN 使用私有 SQLite 程式庫。"
+        "在 macOS Finder 中使用 SVN 右鍵選單和狀態圖示。Finder 整合預設關閉。",
+        "在 SVN 提交清單中查看本機檔案大小。"
       ]
     },
     "ja": {
-      "title": "チェックアウトの復旧と macOS SQLite の修正",
+      "title": "Finder 連携とコミット対象のファイルサイズ",
       "items": [
-        "大規模な SVN チェックアウトの2分間の制限を撤廃。",
-        "作業コピーのロックをクリーンアップして再試行。",
-        "macOS の SVN に専用 SQLite ライブラリを同梱。"
+        "macOS の Finder に SVN のコンテキストメニューと状態バッジを追加しました。Finder 連携は既定で無効です。",
+        "SVN のコミット一覧でローカルファイルのサイズを確認できます。"
       ]
     },
     "ko": {
-      "title": "체크아웃 복구 및 macOS SQLite 수정",
+      "title": "Finder 연동 및 커밋 파일 크기",
       "items": [
-        "대규모 SVN 체크아웃의 2분 제한을 제거했습니다.",
-        "잠긴 작업 사본을 정리하고 체크아웃을 다시 시도합니다.",
-        "macOS SVN에 전용 SQLite 라이브러리를 포함합니다."
+        "macOS Finder에 SVN 컨텍스트 메뉴와 상태 배지를 추가했습니다. Finder 연동은 기본적으로 꺼져 있습니다.",
+        "SVN 커밋 목록에서 로컬 파일 크기를 확인할 수 있습니다."
       ]
     }
   }
