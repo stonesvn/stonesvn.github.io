@@ -134,7 +134,9 @@ jobs:
         if: steps.release.outputs.sync == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: node source/release-history.mjs
+        run: |
+          node source/release-history.mjs
+          node source/downloads.mjs "$RUNNER_TEMP/release.json"
       - name: Build static website
         if: steps.release.outputs.deploy == 'true'
         run: |
@@ -156,7 +158,7 @@ jobs:
           test "$(gh api repos/firzen/StoneSVN/releases/latest --jq .tag_name)" = "$RELEASE_TAG"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/screenshots source/release.json source/release-history.json index.html en zh-CN zh-TW ja ko sitemap.xml robots.txt
+          git add assets/screenshots source/downloads.json source/release.json source/release-history.json index.html en zh-CN zh-TW ja ko sitemap.xml robots.txt
           if ! git diff --cached --quiet; then
             git commit -m "Sync $RELEASE_TAG release notes and localized screenshots"
             git push origin HEAD:main

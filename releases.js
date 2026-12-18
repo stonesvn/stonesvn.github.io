@@ -72,7 +72,7 @@
   }
   function fallback() {
     labels.forEach(({element, fallback}) => { element.textContent = fallback; });
-    document.querySelectorAll('[data-release-link], [data-release-asset]').forEach(element => { element.href = latest; });
+    document.querySelectorAll('[data-release-link], [data-release-asset]').forEach(element => { element.href = element.dataset?.staticAsset || latest; });
     const schema = document.querySelector('script[type="application/ld+json"]');
     if (schema) {
       try {

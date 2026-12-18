@@ -26,7 +26,7 @@
 
 各页面包含静态翻译、独立标题与描述、canonical、双向 hreflang、Open Graph / Twitter 分享信息与 SoftwareApplication 结构化数据。根入口默认提供完整英文内容，canonical 与 x-default 都指向 `/en/`；启用 JavaScript 时继续按浏览器语言自动匹配。sitemap.xml 列出五种语言页面。
 
-版本号与下载链接由 `releases.js` 自动读取 GitHub 最新正式版本。接口返回的 tag、发布页和实际安装包地址用于更新页面及结构化数据，无需手动修改主页版本号；正式版同步任务会自动重建静态更新说明和截图。未加载 JavaScript、API 不可用或对应安装包缺失时，按钮指向 GitHub 的 `/releases/latest` 页面，不保留旧版本链接。接口失败时保留静态版本元数据，旧缓存不能把新部署页面降回旧版本。每个浏览器会话缓存 5 分钟以减少 API 请求；缓存到期后再次访问或返回页面会刷新。截图由应用源码和 docs/images/workspace-demo.js 的虚构数据生成，各语言分别截取浅色工作台、深色工作台与属性页，位于 assets/screenshots/，与页面语言、分享预览和主题切换同步。
+版本号与下载链接由 `releases.js` 自动读取 GitHub 最新正式版本。接口返回的 tag、发布页和实际安装包地址用于更新页面及结构化数据，无需手动修改主页版本号；正式版同步任务会自动重建静态更新说明和截图。同步任务通过 `node source/downloads.mjs <GitHub Release JSON 路径>` 提取实际上传的安装包名。构建仅在 `source/downloads.json` 和发布清单标签一致时写入静态直链。禁用 JavaScript 或 API 请求失败时使用静态直链，无法确定安装包时回退到发布页。接口失败时保留静态版本元数据，旧缓存不能把新部署页面降回旧版本。每个浏览器会话缓存 5 分钟以减少 API 请求；缓存到期后再次访问或返回页面会刷新。截图由应用源码和 docs/images/workspace-demo.js 的虚构数据生成，各语言分别截取浅色工作台、深色工作台与属性页，位于 assets/screenshots/，与页面语言、分享预览和主题切换同步。
 
 ## 正式发布自动同步
 
@@ -45,3 +45,5 @@
 ## English guides
 
 The English guides are maintained in source/guides.mjs and rendered by source/build-guides.mjs during node build.mjs. They are linked from the English homepage and the generated /en/guides/ directory, and included in sitemap.xml. Article breadcrumbs and matching BreadcrumbList data link back to this directory. Review the pinned v1.1.2 content and verification date when behavior changes. Generated pages are included by the existing Pages deployment.
+
+首页演示使用 `assets/tour-1.10.0/` 中的五语提交、对比和更新结果截图，来自 v1.10.0 虚构数据的 `SCREENSHOT_INCLUDE_DETAILS=1` 捕获。工作区和属性截图继续跟随 Latest。Finder 使用菜单示意，更新演示使用静态示例记录，不连接仓库。

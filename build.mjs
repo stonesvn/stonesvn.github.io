@@ -7,6 +7,7 @@ import {historyEntries} from './source/release-history.mjs';
 const directory=path.dirname(fileURLToPath(import.meta.url));
 const template=await readFile(path.join(directory,'source/template.html'),'utf8');
 const translations=JSON.parse(await readFile(path.join(directory,'source/translations.json'),'utf8'));
+const downloads=JSON.parse(await readFile(path.join(directory,'source/downloads.json'),'utf8'));
 const origin='https://stonesvn.github.io';
 let release;
 try { release=JSON.parse(await readFile(path.join(directory,'source/release.json'),'utf8')); } catch(error) { if(error.code!=='ENOENT')throw error; }
@@ -46,6 +47,13 @@ function render(lang){
   .replace(`value="${lang}"`,`value="${lang}" selected`)
   .replace('https://github.com/firzen/StoneSVN/blob/main/docs/user-guide.md',`https://github.com/firzen/StoneSVN/blob/main/${readmes[lang]}`);
  html=html.replace('https://github.com/firzen/StoneSVN/blob/main/README.md#全局忽略',`https://github.com/firzen/StoneSVN/blob/main/${lang==='zh-CN'?'README.cn.md#全局忽略':'README.md#global-ignore-rules'}`);
+ if(lang==='zh-CN'){
+  html=html.replaceAll('/docs/macos-distribution.md#finder-integration','/docs/macos-distribution.zh-CN.md#finder-集成')
+    .replaceAll('/docs/macos-distribution.md','/docs/macos-distribution.zh-CN.md')
+    .replaceAll('/docs/user-guide.md','/docs/user-guide.zh-CN.md')
+    .replaceAll('/docs/git-support.md','/docs/git-support.zh-CN.md')
+    .replaceAll('/QUICKSTART.md','/QUICKSTART.zh-CN.md');
+ }
  const url=`${origin}/${lang}/`;
  const description=html.match(/<meta name="description" content="([^"]*)"/)[1];
  const schema={'@context':'https://schema.org','@type':'SoftwareApplication',name:'StoneSVN',applicationCategory:'DeveloperApplication',operatingSystem:'Windows, macOS, Linux',inLanguage:lang,url,description,license:'https://opensource.org/license/mit',downloadUrl:'https://github.com/firzen/StoneSVN/releases/latest',image:`${origin}/assets/screenshots/${lang}-workspace-light.png`,...(release?{softwareVersion:release.version,datePublished:release.publishedAt}:{}),offers:{'@type':'Offer',price:'0',priceCurrency:'USD'}};
@@ -54,6 +62,14 @@ function render(lang){
  const links=languages.map(other=>`<a href="/${other}/" lang="${other}" hreflang="${other}"${other===lang?' aria-current="page"':''}>${names[other]}</a>`).join('');
  html=html.replace('</footer>',`</footer><nav class="language-links container" aria-label="Languages">${links}</nav>`);
  if(release){
+  if(downloads.tag===release.tag){
+   html=html.replace(/data-release-asset="([^"]+)" href="[^"]+"/g,(attribute,key)=>{
+    const name=downloads.files[key];
+    if(!name || !/^[a-zA-Z0-9._-]+$/.test(name))return attribute;
+    const url=`https://github.com/firzen/StoneSVN/releases/download/${release.tag}/${name}`;
+    return `data-release-asset="${key}" data-static-asset="${url}" href="${url}"`;
+   });
+  }
   const headings={en:'What’s new','zh-CN':'最新更新','zh-TW':'最新更新',ja:'最新の更新',ko:'최신 업데이트'};
   const details={en:'Full release notes','zh-CN':'完整更新说明','zh-TW':'完整更新說明',ja:'更新内容の詳細',ko:'전체 릴리스 노트'};
   const latestLabels={en:'Latest','zh-CN':'最新版本','zh-TW':'最新版本',ja:'最新バージョン',ko:'최신 버전'};

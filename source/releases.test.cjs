@@ -9,10 +9,10 @@ function release(version) {
   const name = `StoneSVN_${version}_aarch64.dmg`
   return { tag_name: `v${version}`, draft: false, prerelease: false, html_url: `${repository}/releases/tag/v${version}`, assets: [{ name, state: 'uploaded', browser_download_url: `${repository}/releases/download/v${version}/${name}` }] }
 }
-async function load({ cached, response = release('1.1.2'), ok = true } = {}) {
+async function load({ cached, staticAsset, response = release('1.1.2'), ok = true } = {}) {
   const label = { textContent: 'v1.1.2 is here', dataset: { releaseTemplate: '{version} is here' } }
   const link = { href: `${repository}/releases/tag/v1.1.2` }
-  const asset = { href: `${repository}/releases/latest`, dataset: { releaseAsset: 'mac-arm' } }
+  const asset = { href: `${repository}/releases/latest`, dataset: { releaseAsset: 'mac-arm', staticAsset } }
   const schema = { textContent: JSON.stringify({ '@type': 'SoftwareApplication', softwareVersion: '1.1.2' }) }
   let requests = 0
   let cache = cached ? JSON.stringify({ at: Date.now(), data: cached }) : null
@@ -52,4 +52,10 @@ test('a stale API response or prerelease cannot replace the static stable versio
     assert.equal(page.schema.softwareVersion, '1.1.2')
     assert.equal(page.label.textContent, 'v1.1.2 is here')
   }
+})
+
+test('API failure restores the direct installer verified at build time', async () => {
+  const staticAsset = release('1.1.2').assets[0].browser_download_url
+  const page = await load({ ok: false, staticAsset })
+  assert.equal(page.asset.href, staticAsset)
 })
