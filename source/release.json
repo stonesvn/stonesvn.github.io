@@ -1,53 +1,48 @@
 {
-  "tag": "v1.11.0",
-  "version": "1.11.0",
-  "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.11.0",
-  "publishedAt": "2026-12-24T09:33:05Z",
-  "sourceSha": "edd19cec1aca85a8203d5a7d6ce5d71a86339ae7",
+  "tag": "v1.12.0",
+  "version": "1.12.0",
+  "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.12.0",
+  "publishedAt": "2026-12-25T08:19:21Z",
+  "sourceSha": "d66504c2566b114dda958a71ed91273a0f402cec",
   "notes": {
     "en": {
-      "title": "One Timeline for projects, files, and folders",
+      "title": "Merge SVN branches from Timeline",
       "items": [
-        "Use Timeline for the whole project or filter it to a file or folder. Existing file history entry points now open Timeline.",
-        "Right-click a node in the Properties project tree to reveal it in the file manager, copy its path, or open its Timeline.",
-        "In commit details, click Compare beside a changed file or double-click the row to open its diff.",
-        "Fix the blue window border after opening Timeline in dark mode and keep Query accessible in narrow windows."
+        "Browse a source branch without switching your working copy. Select eligible revisions or paste a list such as 1256,1258,1260-1265.",
+        "Review merged revisions, affected paths and potential conflicts before applying changes locally. Edit the suggested merge message before committing.",
+        "Open large Properties trees and Update lists faster. Compare files from branch history and cancel revision exports."
       ]
     },
     "zh-CN": {
-      "title": "统一项目、文件和文件夹的时间线",
+      "title": "在时间线中合并 SVN 分支",
       "items": [
-        "在时间线中查看整个项目、单个文件或文件夹的提交记录。原有的文件追溯入口统一打开时间线。",
-        "右键单击属性页的项目树节点，可在文件管理器中显示、复制路径或打开时间线。",
-        "在提交详情中，单击变更文件右侧的「对比」或双击文件行，即可查看差异。",
-        "修复深色模式打开时间线后出现的蓝色外框，以及窗口较窄时「查询」按钮被遮挡的问题。"
+        "无需切换工作副本即可浏览来源分支。勾选待合并版本，或粘贴 1256,1258,1260-1265 这样的版本列表。",
+        "合并前可查看已合并版本、涉及的路径和潜在冲突。合并只修改本地工作副本，提交前可编辑自动生成的合并说明。",
+        "加快属性文件树和更新列表的显示。支持对比分支历史中的文件，也可取消版本导出。"
       ]
     },
     "zh-TW": {
-      "title": "統一專案、檔案和資料夾的時間軸",
+      "title": "在時間線中合併 SVN 分支",
       "items": [
-        "可在時間軸中查看整個專案、單一檔案或資料夾的提交記錄。",
-        "在屬性頁的專案樹上按右鍵，可在檔案管理員中顯示、複製路徑或開啟時間軸。",
-        "在提交詳情中，點選變更檔案旁的「比對」或按兩下檔案列，即可查看差異。",
-        "修正深色模式的藍色外框，以及視窗較窄時查詢按鈕被遮住的問題。"
+        "瀏覽來源分支時無需切換工作副本。勾選待合併版本，或貼上 1256,1258,1260-1265 這類版本清單。",
+        "合併前可查看已合併版本、涉及的路徑與可能的衝突。合併只修改本機工作副本，提交前可編輯自動產生的合併說明。",
+        "加快屬性檔案樹和更新清單的顯示。支援比對分支歷史中的檔案，也可取消版本匯出。"
       ]
     },
     "ja": {
-      "title": "プロジェクト・ファイル・フォルダーの履歴をタイムラインに統合",
+      "title": "タイムラインから SVN ブランチをマージ",
       "items": [
-        "タイムラインでプロジェクト全体、ファイル、フォルダーのコミット履歴を確認できます。",
-        "プロパティ画面のツリーを右クリックすると、ファイルマネージャーでの表示、パスのコピー、タイムラインの表示ができます。",
-        "コミット詳細では、変更ファイルの比較ボタンをクリックするか、ファイルの行をダブルクリックして差分を開けます。",
-        "ダークモードで青い枠が表示される問題と、ウィンドウ幅が狭いときに検索ボタンが隠れる問題を修正しました。"
+        "作業コピーを切り替えずに別のブランチを参照できます。対象のリビジョンを選ぶか、1256,1258,1260-1265 のような一覧を貼り付けます。",
+        "マージ済みのリビジョン、対象パス、競合の可能性を確認してから作業コピーに適用できます。コミット前に自動生成されたメッセージを編集できます。",
+        "プロパティのファイルツリーと更新一覧の表示を高速化しました。ブランチ履歴のファイル比較とリビジョンのエクスポートのキャンセルにも対応しました。"
       ]
     },
     "ko": {
-      "title": "프로젝트·파일·폴더 이력을 타임라인으로 통합",
+      "title": "타임라인에서 SVN 브랜치 병합",
       "items": [
-        "타임라인에서 전체 프로젝트, 파일 또는 폴더의 커밋 이력을 확인할 수 있습니다.",
-        "속성 화면의 프로젝트 트리에서 마우스 오른쪽 버튼을 클릭하면 파일 관리자에서 보기, 경로 복사, 타임라인 열기를 사용할 수 있습니다.",
-        "커밋 상세에서 변경 파일 옆의 비교 버튼을 클릭하거나 파일 행을 두 번 클릭하면 차이를 볼 수 있습니다.",
-        "다크 모드에서 파란 테두리가 나타나는 문제와 창이 좁을 때 조회 버튼이 가려지는 문제를 수정했습니다."
+        "작업 사본을 전환하지 않고 다른 브랜치를 탐색하세요. 병합할 리비전을 선택하거나 1256,1258,1260-1265와 같은 목록을 붙여 넣을 수 있습니다.",
+        "이미 병합된 리비전, 영향받는 경로와 예상 충돌을 확인한 후 작업 사본에 적용하세요. 커밋 전에 자동 생성된 병합 메시지를 편집할 수 있습니다.",
+        "속성 파일 트리와 업데이트 목록 표시 속도를 개선했습니다. 브랜치 기록의 파일을 비교하고 리비전 내보내기를 취소할 수 있습니다."
       ]
     }
   }
