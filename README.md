@@ -46,4 +46,4 @@
 
 The English guides are maintained in source/guides.mjs and rendered by source/build-guides.mjs during node build.mjs. They are linked from the English homepage and the generated /en/guides/ directory, and included in sitemap.xml. Article breadcrumbs and matching BreadcrumbList data link back to this directory. Review the pinned v1.1.2 content and verification date when behavior changes. Generated pages are included by the existing Pages deployment.
 
-首页演示使用 `assets/tour-1.10.0/` 中的五语提交、对比和更新结果截图，来自 v1.10.0 虚构数据的 `SCREENSHOT_INCLUDE_DETAILS=1` 捕获。工作区和属性截图继续跟随 Latest。Finder 使用菜单示意，更新演示使用静态示例记录，不连接仓库。
+首页演示使用 `assets/tour-1.12.0/` 中的五语提交、对比和更新结果截图，与 `assets/stash-1.12.0/` 中的部分贮藏示例均来自 v1.12.0 虚构数据的 `SCREENSHOT_INCLUDE_DETAILS=1` 捕获。工作区和属性截图继续跟随 Latest。Finder 使用菜单示意，更新演示使用静态示例记录，不连接仓库。

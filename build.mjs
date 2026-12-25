@@ -6,6 +6,7 @@ import {buildGuides,guideSection,guideSitemap} from './source/build-guides.mjs';
 import {historyEntries} from './source/release-history.mjs';
 const directory=path.dirname(fileURLToPath(import.meta.url));
 const template=await readFile(path.join(directory,'source/template.html'),'utf8');
+const scriptVersion=createHash('sha256').update(await readFile(path.join(directory,'script.js'))).digest('hex').slice(0,12);
 const translations=JSON.parse(await readFile(path.join(directory,'source/translations.json'),'utf8'));
 const downloads=JSON.parse(await readFile(path.join(directory,'source/downloads.json'),'utf8'));
 const origin='https://stonesvn.github.io';
@@ -41,9 +42,9 @@ function render(lang){
   .replace(/<title>.*?<\/title>/,`<title>${escape(titles[lang])}</title>`)
   .replace(/<meta property="og:title" content="[^"]*">/,`<meta property="og:title" content="${escape(titles[lang])}">`)
   .replaceAll('href="assets/','href="/assets/').replaceAll('src="assets/','src="/assets/')
-  .replaceAll('/assets/stash-1.7.0/zh-CN.png', `/assets/stash-1.7.0/${lang}.png`)
+  .replaceAll('/assets/stash-1.12.0/zh-CN.png', `/assets/stash-1.12.0/${lang}.png`)
   .replaceAll('/assets/workspace-light.png',`/assets/screenshots/${lang}-workspace-light.png`).replaceAll('/assets/properties.png',`/assets/screenshots/${lang}-properties.png`)
-  .replace('href="style.css"','href="/style.css"').replace('src="script.js"','src="/script.js"')
+  .replace('href="style.css"','href="/style.css"').replace('src="script.js"',`src="/script.js?v=${scriptVersion}"`)
   .replace(`value="${lang}"`,`value="${lang}" selected`)
   .replace('https://github.com/firzen/StoneSVN/blob/main/docs/user-guide.md',`https://github.com/firzen/StoneSVN/blob/main/${readmes[lang]}`);
  html=html.replace('https://github.com/firzen/StoneSVN/blob/main/README.md#全局忽略',`https://github.com/firzen/StoneSVN/blob/main/${lang==='zh-CN'?'README.cn.md#全局忽略':'README.md#global-ignore-rules'}`);

@@ -12,8 +12,7 @@ languageSelect.addEventListener('change', () => {
   location.assign(url.href);
 });
 
-// The workspace and properties images follow the current release. The other
-// examples show the version in which the progress panel was introduced.
+// Workspace and Properties follow Latest. Other examples use versioned captures.
 const tour = document.querySelector('.tour');
 const zoom = document.querySelector('.zoom');
 const viewer = document.getElementById('viewer');
@@ -35,7 +34,7 @@ function showView() {
   const version = screenshot.dataset.release;
   const src = workspace || properties
     ? '/assets/screenshots/' + filename + (version ? '?v=' + version : '')
-    : '/assets/tour-1.10.0/' + filename;
+    : '/assets/tour-1.12.0/' + filename;
   zoom.href = screenshot.src = src;
   screenshot.alt = workspace ? originalAlt : 'StoneSVN · ' + button.textContent;
   heading.textContent = workspace ? originalHeading : button.textContent;
