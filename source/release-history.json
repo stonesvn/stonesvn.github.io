@@ -1,5 +1,48 @@
 [
   {
+    "tag": "v1.13.0",
+    "version": "1.13.0",
+    "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.13.0",
+    "publishedAt": "2026-12-26T02:46:43Z",
+    "notes": {
+      "en": {
+        "title": "Compare revisions from Timeline",
+        "items": [
+          "Select two revisions to compare them directly. The selection control keeps the table header steady.",
+          "Open comparisons in VS Code or a custom tool. The built-in Diff view gives code more room and keeps large comparisons responsive."
+        ]
+      },
+      "zh-CN": {
+        "title": "在时间线中比较版本",
+        "items": [
+          "勾选两个版本即可直接比较，勾选时表头高度保持一致。",
+          "支持使用 VS Code 或自定义工具对比。内置 Diff 为代码留出更多空间，并改善大量文件和大文件的比较性能。"
+        ]
+      },
+      "zh-TW": {
+        "title": "在時間線中比較版本",
+        "items": [
+          "勾選兩個版本即可直接比較，勾選時表頭高度保持一致。",
+          "支援使用 VS Code 或自訂工具比較。內建 Diff 為程式碼保留更多空間，並改善大量檔案和大型檔案的比較效能。"
+        ]
+      },
+      "ja": {
+        "title": "タイムラインでリビジョンを比較",
+        "items": [
+          "2 つのリビジョンを選択して直接比較できます。選択しても表のヘッダーの高さは変わりません。",
+          "VS Code や任意の外部ツールで比較できます。内蔵の差分表示はコードの表示領域を広げ、多数のファイルや大きなファイルの比較を改善しました。"
+        ]
+      },
+      "ko": {
+        "title": "타임라인에서 리비전 비교",
+        "items": [
+          "리비전 두 개를 선택해 바로 비교할 수 있습니다. 선택해도 표 머리글 높이가 유지됩니다.",
+          "VS Code 또는 사용자 지정 도구로 비교할 수 있습니다. 내장 비교 화면의 코드 영역을 넓히고 많은 파일과 큰 파일의 비교 성능을 개선했습니다."
+        ]
+      }
+    }
+  },
+  {
     "tag": "v1.12.0",
     "version": "1.12.0",
     "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.12.0",
@@ -182,49 +225,6 @@
         "items": [
           "파일 변경 내역과 유형별 건수를 확인하세요. 위로 스크롤하면 자동 스크롤이 멈추고 최신 기록으로 이동하면 다시 시작됩니다.",
           "프로젝트를 마우스 오른쪽 버튼으로 클릭해 SVN URL을 복사하세요. URL과 대상 폴더를 입력하면 바로 체크아웃할 수 있습니다."
-        ]
-      }
-    }
-  },
-  {
-    "tag": "v1.9.0",
-    "version": "1.9.0",
-    "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.9.0",
-    "publishedAt": "2026-12-17T05:00:04Z",
-    "notes": {
-      "en": {
-        "title": "Finder integration and commit file sizes",
-        "items": [
-          "Use Finder shortcuts and SVN status badges on macOS. Finder integration is off by default.",
-          "See local file sizes in the SVN commit list."
-        ]
-      },
-      "zh-CN": {
-        "title": "Finder 集成和提交文件大小",
-        "items": [
-          "在 macOS Finder 中使用 SVN 右键菜单和状态图标。Finder 集成默认关闭。",
-          "在 SVN 提交列表中查看本地文件大小。"
-        ]
-      },
-      "zh-TW": {
-        "title": "Finder 整合與提交檔案大小",
-        "items": [
-          "在 macOS Finder 中使用 SVN 右鍵選單和狀態圖示。Finder 整合預設關閉。",
-          "在 SVN 提交清單中查看本機檔案大小。"
-        ]
-      },
-      "ja": {
-        "title": "Finder 連携とコミット対象のファイルサイズ",
-        "items": [
-          "macOS の Finder に SVN のコンテキストメニューと状態バッジを追加しました。Finder 連携は既定で無効です。",
-          "SVN のコミット一覧でローカルファイルのサイズを確認できます。"
-        ]
-      },
-      "ko": {
-        "title": "Finder 연동 및 커밋 파일 크기",
-        "items": [
-          "macOS Finder에 SVN 컨텍스트 메뉴와 상태 배지를 추가했습니다. Finder 연동은 기본적으로 꺼져 있습니다.",
-          "SVN 커밋 목록에서 로컬 파일 크기를 확인할 수 있습니다."
         ]
       }
     }
