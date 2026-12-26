@@ -1,43 +1,38 @@
 {
-  "tag": "v1.13.0",
-  "version": "1.13.0",
-  "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.13.0",
-  "publishedAt": "2026-12-26T02:46:43Z",
-  "sourceSha": "0e646f8457c91c30339d820ef2ec801159f7e07e",
+  "tag": "v1.13.1",
+  "version": "1.13.1",
+  "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.13.1",
+  "publishedAt": "2026-12-26T07:20:54Z",
+  "sourceSha": "37273a38ee72c73b9b191268b1a938aac324f80e",
   "notes": {
     "en": {
-      "title": "Compare revisions from Timeline",
+      "title": "Remember SVN credentials",
       "items": [
-        "Select two revisions to compare them directly. The selection control keeps the table header steady.",
-        "Open comparisons in VS Code or a custom tool. The built-in Diff view gives code more room and keeps large comparisons responsive."
+        "Use the SVN authentication cache after restart with the new Remember username and password option. Saving depends on SVN and system settings."
       ]
     },
     "zh-CN": {
-      "title": "在时间线中比较版本",
+      "title": "记住 SVN 账号密码",
       "items": [
-        "勾选两个版本即可直接比较，勾选时表头高度保持一致。",
-        "支持使用 VS Code 或自定义工具对比。内置 Diff 为代码留出更多空间，并改善大量文件和大文件的比较性能。"
+        "认证弹窗新增「记住账号密码」，通过 SVN 登录缓存供重启后使用。保存结果取决于 SVN 和系统配置。"
       ]
     },
     "zh-TW": {
-      "title": "在時間線中比較版本",
+      "title": "記住 SVN 帳號密碼",
       "items": [
-        "勾選兩個版本即可直接比較，勾選時表頭高度保持一致。",
-        "支援使用 VS Code 或自訂工具比較。內建 Diff 為程式碼保留更多空間，並改善大量檔案和大型檔案的比較效能。"
+        "認證視窗新增「記住帳號密碼」，透過 SVN 登入快取供重新啟動後使用。儲存結果取決於 SVN 和系統設定。"
       ]
     },
     "ja": {
-      "title": "タイムラインでリビジョンを比較",
+      "title": "SVN 認証情報を保存",
       "items": [
-        "2 つのリビジョンを選択して直接比較できます。選択しても表のヘッダーの高さは変わりません。",
-        "VS Code や任意の外部ツールで比較できます。内蔵の差分表示はコードの表示領域を広げ、多数のファイルや大きなファイルの比較を改善しました。"
+        "認証ダイアログにユーザー名とパスワードの保存を追加しました。再起動後は SVN 認証キャッシュを使用します。保存は SVN とシステム設定に依存します。"
       ]
     },
     "ko": {
-      "title": "타임라인에서 리비전 비교",
+      "title": "SVN 인증 정보 기억",
       "items": [
-        "리비전 두 개를 선택해 바로 비교할 수 있습니다. 선택해도 표 머리글 높이가 유지됩니다.",
-        "VS Code 또는 사용자 지정 도구로 비교할 수 있습니다. 내장 비교 화면의 코드 영역을 넓히고 많은 파일과 큰 파일의 비교 성능을 개선했습니다."
+        "인증 대화 상자에서 사용자 이름과 비밀번호를 기억할 수 있습니다. 재시작 후 SVN 인증 캐시를 사용하며 저장 여부는 SVN 및 시스템 설정에 따라 다릅니다."
       ]
     }
   }
