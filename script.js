@@ -16,6 +16,14 @@ languageSelect.addEventListener('change', () => {
 const tour = document.querySelector('.tour');
 const zoom = document.querySelector('.zoom');
 const viewer = document.getElementById('viewer');
+const platform = navigator.userAgentData?.platform || navigator.platform;
+const desktop = /^Win/i.test(platform) ? 'windows' :
+  /^Mac/i.test(platform) && navigator.maxTouchPoints < 2 ? 'mac' :
+  /^Linux/i.test(platform) && !/Android|CrOS/.test(navigator.userAgent) ? 'linux' : null;
+if (desktop) document.getElementById(desktop + '-download').classList.add('current-os');
+
+const scale = viewer.querySelector('.scale');
+const viewport = viewer.querySelector('.viewport');
 const preview = viewer.querySelector('img');
 const locale = document.documentElement.lang;
 const switcher = document.querySelector('.theme-switch');
@@ -58,13 +66,23 @@ zoom.addEventListener('click', event => {
   event.preventDefault();
   preview.src = screenshot.currentSrc || screenshot.src;
   preview.alt = screenshot.alt;
-  viewer.classList.remove('expanded');
+  setExpanded(false);
   viewer.showModal();
-  viewer.scrollTo(0, 0);
+  viewport.scrollTo(0, 0);
 });
-preview.addEventListener('click', () => viewer.classList.toggle('expanded'));
+function setExpanded(expanded) {
+  viewer.classList.toggle('expanded', expanded);
+  scale.setAttribute('aria-pressed', String(expanded));
+}
+function toggleSize() {
+  setExpanded(!viewer.classList.contains('expanded'));
+  viewport.focus({preventScroll: true});
+}
+scale.addEventListener('click', toggleSize);
+preview.addEventListener('click', toggleSize);
+viewer.querySelector('.close').addEventListener('click', () => viewer.close());
 viewer.addEventListener('click', event => {
-  if (event.target !== preview) viewer.close();
+  if (event.target === viewer) viewer.close();
 });
 
 // A finite, local demonstration. Pause when it leaves the viewport.
