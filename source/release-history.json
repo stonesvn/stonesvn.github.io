@@ -1,5 +1,48 @@
 [
   {
+    "tag": "v1.15.1",
+    "version": "1.15.1",
+    "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.15.1",
+    "publishedAt": "2026-12-28T01:03:20Z",
+    "notes": {
+      "en": {
+        "title": "Linux AppImage startup fix",
+        "items": [
+          "Use the system Wayland client library to fix a blank AppImage window on Void Linux.",
+          "Reduce the download sizes of AppImage, DEB, RPM and macOS DMG packages."
+        ]
+      },
+      "zh-CN": {
+        "title": "修复 Linux AppImage 启动灰窗",
+        "items": [
+          "改用系统 Wayland 客户端库，修复 Void Linux 上 AppImage 启动后显示空白窗口的问题。",
+          "缩小 AppImage、DEB、RPM 和 macOS DMG 的下载体积。"
+        ]
+      },
+      "zh-TW": {
+        "title": "修正 Linux AppImage 啟動空白視窗",
+        "items": [
+          "改用系統 Wayland 用戶端程式庫，修正 Void Linux 上 AppImage 啟動後顯示空白視窗的問題。",
+          "縮小 AppImage、DEB、RPM 與 macOS DMG 的下載大小。"
+        ]
+      },
+      "ja": {
+        "title": "Linux AppImage の起動時の不具合を修正",
+        "items": [
+          "システムの Wayland クライアントライブラリを使用し、Void Linux で AppImage のウィンドウが空白になる問題を修正しました。",
+          "AppImage、DEB、RPM、macOS DMG のダウンロードサイズを削減しました。"
+        ]
+      },
+      "ko": {
+        "title": "Linux AppImage 시작 오류 수정",
+        "items": [
+          "시스템 Wayland 클라이언트 라이브러리를 사용하여 Void Linux에서 AppImage 창이 비어 있던 문제를 해결했습니다.",
+          "AppImage, DEB, RPM, macOS DMG의 다운로드 크기를 줄였습니다."
+        ]
+      }
+    }
+  },
+  {
     "tag": "v1.15.0",
     "version": "1.15.0",
     "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.15.0",
@@ -172,54 +215,6 @@
         "items": [
           "리비전 두 개를 선택해 바로 비교할 수 있습니다. 선택해도 표 머리글 높이가 유지됩니다.",
           "VS Code 또는 사용자 지정 도구로 비교할 수 있습니다. 내장 비교 화면의 코드 영역을 넓히고 많은 파일과 큰 파일의 비교 성능을 개선했습니다."
-        ]
-      }
-    }
-  },
-  {
-    "tag": "v1.12.0",
-    "version": "1.12.0",
-    "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.12.0",
-    "publishedAt": "2026-12-25T08:19:21Z",
-    "notes": {
-      "en": {
-        "title": "Merge SVN branches from Timeline",
-        "items": [
-          "Browse a source branch without switching your working copy. Select eligible revisions or paste a list such as 1256,1258,1260-1265.",
-          "Review merged revisions, affected paths and potential conflicts before applying changes locally. Edit the suggested merge message before committing.",
-          "Open large Properties trees and Update lists faster. Compare files from branch history and cancel revision exports."
-        ]
-      },
-      "zh-CN": {
-        "title": "在时间线中合并 SVN 分支",
-        "items": [
-          "无需切换工作副本即可浏览来源分支。勾选待合并版本，或粘贴 1256,1258,1260-1265 这样的版本列表。",
-          "合并前可查看已合并版本、涉及的路径和潜在冲突。合并只修改本地工作副本，提交前可编辑自动生成的合并说明。",
-          "加快属性文件树和更新列表的显示。支持对比分支历史中的文件，也可取消版本导出。"
-        ]
-      },
-      "zh-TW": {
-        "title": "在時間線中合併 SVN 分支",
-        "items": [
-          "瀏覽來源分支時無需切換工作副本。勾選待合併版本，或貼上 1256,1258,1260-1265 這類版本清單。",
-          "合併前可查看已合併版本、涉及的路徑與可能的衝突。合併只修改本機工作副本，提交前可編輯自動產生的合併說明。",
-          "加快屬性檔案樹和更新清單的顯示。支援比對分支歷史中的檔案，也可取消版本匯出。"
-        ]
-      },
-      "ja": {
-        "title": "タイムラインから SVN ブランチをマージ",
-        "items": [
-          "作業コピーを切り替えずに別のブランチを参照できます。対象のリビジョンを選ぶか、1256,1258,1260-1265 のような一覧を貼り付けます。",
-          "マージ済みのリビジョン、対象パス、競合の可能性を確認してから作業コピーに適用できます。コミット前に自動生成されたメッセージを編集できます。",
-          "プロパティのファイルツリーと更新一覧の表示を高速化しました。ブランチ履歴のファイル比較とリビジョンのエクスポートのキャンセルにも対応しました。"
-        ]
-      },
-      "ko": {
-        "title": "타임라인에서 SVN 브랜치 병합",
-        "items": [
-          "작업 사본을 전환하지 않고 다른 브랜치를 탐색하세요. 병합할 리비전을 선택하거나 1256,1258,1260-1265와 같은 목록을 붙여 넣을 수 있습니다.",
-          "이미 병합된 리비전, 영향받는 경로와 예상 충돌을 확인한 후 작업 사본에 적용하세요. 커밋 전에 자동 생성된 병합 메시지를 편집할 수 있습니다.",
-          "속성 파일 트리와 업데이트 목록 표시 속도를 개선했습니다. 브랜치 기록의 파일을 비교하고 리비전 내보내기를 취소할 수 있습니다."
         ]
       }
     }

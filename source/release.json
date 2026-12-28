@@ -1,48 +1,43 @@
 {
-  "tag": "v1.15.0",
-  "version": "1.15.0",
-  "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.15.0",
-  "publishedAt": "2026-12-27T08:56:52Z",
-  "sourceSha": "a9962114ceba0d4daa3f9220a6f4f3ed622671f6",
+  "tag": "v1.15.1",
+  "version": "1.15.1",
+  "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.15.1",
+  "publishedAt": "2026-12-28T01:03:20Z",
+  "sourceSha": "51d1d342b1b5396c57e1a27fb44de3e965e3b778",
   "notes": {
     "en": {
-      "title": "Release notifications and SVN revision selection",
+      "title": "Linux AppImage startup fix",
       "items": [
-        "See release notes when StoneSVN finds a new stable version.",
-        "Update an SVN working copy to a specific revision and read syntax-highlighted source in Blame.",
-        "Use more compact layouts in narrow windows."
+        "Use the system Wayland client library to fix a blank AppImage window on Void Linux.",
+        "Reduce the download sizes of AppImage, DEB, RPM and macOS DMG packages."
       ]
     },
     "zh-CN": {
-      "title": "新版提醒与 SVN 修订选择",
+      "title": "修复 Linux AppImage 启动灰窗",
       "items": [
-        "发现新正式版时，在弹窗中查看版本号和更新记录。",
-        "更新 SVN 工作副本到指定修订，逐行追溯支持语法高亮。",
-        "窄窗口下的界面布局更紧凑。"
+        "改用系统 Wayland 客户端库，修复 Void Linux 上 AppImage 启动后显示空白窗口的问题。",
+        "缩小 AppImage、DEB、RPM 和 macOS DMG 的下载体积。"
       ]
     },
     "zh-TW": {
-      "title": "新版提醒與 SVN 修訂選擇",
+      "title": "修正 Linux AppImage 啟動空白視窗",
       "items": [
-        "發現新正式版時，可在彈出視窗查看版本號和更新記錄。",
-        "可將 SVN 工作副本更新至指定修訂，逐行追溯支援語法醒目提示。",
-        "窄視窗下的介面配置更緊湊。"
+        "改用系統 Wayland 用戶端程式庫，修正 Void Linux 上 AppImage 啟動後顯示空白視窗的問題。",
+        "縮小 AppImage、DEB、RPM 與 macOS DMG 的下載大小。"
       ]
     },
     "ja": {
-      "title": "更新通知と SVN リビジョン選択",
+      "title": "Linux AppImage の起動時の不具合を修正",
       "items": [
-        "新しい安定版の通知でバージョンと更新内容を確認できます。",
-        "SVN 作業コピーを指定リビジョンに更新でき、行ごとの履歴に構文強調表示が付きます。",
-        "幅の狭いウィンドウで画面配置がよりコンパクトになりました。"
+        "システムの Wayland クライアントライブラリを使用し、Void Linux で AppImage のウィンドウが空白になる問題を修正しました。",
+        "AppImage、DEB、RPM、macOS DMG のダウンロードサイズを削減しました。"
       ]
     },
     "ko": {
-      "title": "업데이트 알림과 SVN 리비전 선택",
+      "title": "Linux AppImage 시작 오류 수정",
       "items": [
-        "새 안정 버전이 나오면 알림에서 버전과 업데이트 내역을 확인할 수 있습니다.",
-        "SVN 작업 복사본을 지정한 리비전으로 업데이트할 수 있으며, 줄별 변경 이력에 구문 강조가 적용됩니다.",
-        "좁은 창에서 화면 배치가 더 간결해졌습니다."
+        "시스템 Wayland 클라이언트 라이브러리를 사용하여 Void Linux에서 AppImage 창이 비어 있던 문제를 해결했습니다.",
+        "AppImage, DEB, RPM, macOS DMG의 다운로드 크기를 줄였습니다."
       ]
     }
   }
