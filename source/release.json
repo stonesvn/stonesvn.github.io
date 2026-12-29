@@ -1,48 +1,48 @@
 {
-  "tag": "v1.16.0",
-  "version": "1.16.0",
-  "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.16.0",
-  "publishedAt": "2026-12-29T06:29:27Z",
-  "sourceSha": "140861de4b49151784c3bcf049a6c304915d9dec",
+  "tag": "v1.16.1",
+  "version": "1.16.1",
+  "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.16.1",
+  "publishedAt": "2026-12-29T08:22:28Z",
+  "sourceSha": "81f8238b66590f9d5202a3d932a3c554866778a1",
   "notes": {
     "en": {
-      "title": "Windows Explorer and SVN merge improvements",
+      "title": "Automatic view refresh fixes",
       "items": [
-        "Use SVN commands from the Windows File Explorer context menu.",
-        "Select two revisions with Command-click or Ctrl-click and compare them from the context menu. Comparisons follow SVN copy history.",
-        "Merge drafts include the original commit messages in revision order."
+        "Refresh working copy status when StoneSVN regains focus.",
+        "Reload Timeline history when returning to the view or application.",
+        "Scan the latest working copy status when opening Commit, preserving drafts and valid file selections."
       ]
     },
     "zh-CN": {
-      "title": "Windows 资源管理器与 SVN 合并改进",
+      "title": "修复页面自动刷新",
       "items": [
-        "在 Windows 文件资源管理器右键菜单中使用 SVN 命令。",
-        "按住 Command 或 Ctrl 点击选择两个修订，再从右键菜单对比。对比支持沿 SVN 复制历史查找版本。",
-        "合并说明按修订号升序附上原提交说明。"
+        "恢复窗口焦点时刷新工作区状态。",
+        "返回时间线页面或应用时重新读取日志。",
+        "打开提交页面时扫描最新状态，保留草稿和有效文件选择。"
       ]
     },
     "zh-TW": {
-      "title": "Windows 檔案總管與 SVN 合併改進",
+      "title": "修復頁面自動重新整理",
       "items": [
-        "在 Windows 檔案總管的右鍵選單中使用 SVN 命令。",
-        "按住 Command 或 Ctrl 點選兩個修訂，再從右鍵選單比較。比較支援追蹤 SVN 複製歷史。",
-        "合併說明依修訂號升冪附上原提交說明。"
+        "視窗恢復焦點時重新整理工作區狀態。",
+        "返回時間軸頁面或應用程式時重新讀取記錄。",
+        "開啟提交頁面時掃描最新狀態，保留草稿和有效的檔案選取。"
       ]
     },
     "ja": {
-      "title": "Windows エクスプローラーと SVN マージの改善",
+      "title": "画面の自動更新を修正",
       "items": [
-        "Windows エクスプローラーの右クリックメニューから SVN コマンドを実行できます。",
-        "Command または Ctrl キーを押しながら 2 つのリビジョンを選択し、右クリックメニューから比較できます。比較は SVN のコピー履歴をたどります。",
-        "マージ用の下書きに元のコミットメッセージをリビジョン順に追加します。"
+        "ウィンドウに戻ると作業コピーの状態を更新します。",
+        "タイムライン画面やアプリに戻ると履歴を再取得します。",
+        "コミット画面を開くと最新の状態を確認し、下書きと有効なファイル選択を保持します。"
       ]
     },
     "ko": {
-      "title": "Windows 파일 탐색기 및 SVN 병합 개선",
+      "title": "화면 자동 새로 고침 수정",
       "items": [
-        "Windows 파일 탐색기의 오른쪽 클릭 메뉴에서 SVN 명령을 실행할 수 있습니다.",
-        "Command 또는 Ctrl 키를 누른 채 리비전 두 개를 선택하고 오른쪽 클릭 메뉴에서 비교할 수 있습니다. 비교 시 SVN 복사 이력을 따릅니다.",
-        "병합 메시지 초안에 원래 커밋 메시지를 리비전 순서대로 추가합니다."
+        "창으로 돌아오면 작업 사본 상태를 새로 고칩니다.",
+        "타임라인 화면이나 앱으로 돌아오면 이력을 다시 불러옵니다.",
+        "커밋 화면을 열 때 최신 상태를 확인하고 초안과 유효한 파일 선택을 유지합니다."
       ]
     }
   }

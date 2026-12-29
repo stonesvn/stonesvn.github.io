@@ -1,5 +1,53 @@
 [
   {
+    "tag": "v1.16.1",
+    "version": "1.16.1",
+    "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.16.1",
+    "publishedAt": "2026-12-29T08:22:28Z",
+    "notes": {
+      "en": {
+        "title": "Automatic view refresh fixes",
+        "items": [
+          "Refresh working copy status when StoneSVN regains focus.",
+          "Reload Timeline history when returning to the view or application.",
+          "Scan the latest working copy status when opening Commit, preserving drafts and valid file selections."
+        ]
+      },
+      "zh-CN": {
+        "title": "修复页面自动刷新",
+        "items": [
+          "恢复窗口焦点时刷新工作区状态。",
+          "返回时间线页面或应用时重新读取日志。",
+          "打开提交页面时扫描最新状态，保留草稿和有效文件选择。"
+        ]
+      },
+      "zh-TW": {
+        "title": "修復頁面自動重新整理",
+        "items": [
+          "視窗恢復焦點時重新整理工作區狀態。",
+          "返回時間軸頁面或應用程式時重新讀取記錄。",
+          "開啟提交頁面時掃描最新狀態，保留草稿和有效的檔案選取。"
+        ]
+      },
+      "ja": {
+        "title": "画面の自動更新を修正",
+        "items": [
+          "ウィンドウに戻ると作業コピーの状態を更新します。",
+          "タイムライン画面やアプリに戻ると履歴を再取得します。",
+          "コミット画面を開くと最新の状態を確認し、下書きと有効なファイル選択を保持します。"
+        ]
+      },
+      "ko": {
+        "title": "화면 자동 새로 고침 수정",
+        "items": [
+          "창으로 돌아오면 작업 사본 상태를 새로 고칩니다.",
+          "타임라인 화면이나 앱으로 돌아오면 이력을 다시 불러옵니다.",
+          "커밋 화면을 열 때 최신 상태를 확인하고 초안과 유효한 파일 선택을 유지합니다."
+        ]
+      }
+    }
+  },
+  {
     "tag": "v1.16.0",
     "version": "1.16.0",
     "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.16.0",
@@ -182,44 +230,6 @@
           "브랜치와 태그를 만들고 브랜치를 전환할 수 있습니다. 각 줄의 작성자와 커밋 메시지를 확인할 수 있습니다.",
           "스크롤하거나 창을 키우면 타임라인에 이력이 더 표시됩니다. 이미지와 바이너리 파일은 외부 도구로 비교할 수 있습니다.",
           "Windows에서 관리자 권한 없이 디렉터리 변경 알림으로 SVN 상태를 증분 갱신합니다."
-        ]
-      }
-    }
-  },
-  {
-    "tag": "v1.13.1",
-    "version": "1.13.1",
-    "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.13.1",
-    "publishedAt": "2026-12-26T07:20:54Z",
-    "notes": {
-      "en": {
-        "title": "Remember SVN credentials",
-        "items": [
-          "Use the SVN authentication cache after restart with the new Remember username and password option. Saving depends on SVN and system settings."
-        ]
-      },
-      "zh-CN": {
-        "title": "记住 SVN 账号密码",
-        "items": [
-          "认证弹窗新增「记住账号密码」，通过 SVN 登录缓存供重启后使用。保存结果取决于 SVN 和系统配置。"
-        ]
-      },
-      "zh-TW": {
-        "title": "記住 SVN 帳號密碼",
-        "items": [
-          "認證視窗新增「記住帳號密碼」，透過 SVN 登入快取供重新啟動後使用。儲存結果取決於 SVN 和系統設定。"
-        ]
-      },
-      "ja": {
-        "title": "SVN 認証情報を保存",
-        "items": [
-          "認証ダイアログにユーザー名とパスワードの保存を追加しました。再起動後は SVN 認証キャッシュを使用します。保存は SVN とシステム設定に依存します。"
-        ]
-      },
-      "ko": {
-        "title": "SVN 인증 정보 기억",
-        "items": [
-          "인증 대화 상자에서 사용자 이름과 비밀번호를 기억할 수 있습니다. 재시작 후 SVN 인증 캐시를 사용하며 저장 여부는 SVN 및 시스템 설정에 따라 다릅니다."
         ]
       }
     }
