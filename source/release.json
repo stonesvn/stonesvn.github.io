@@ -1,43 +1,48 @@
 {
-  "tag": "v1.15.1",
-  "version": "1.15.1",
-  "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.15.1",
-  "publishedAt": "2026-12-28T01:03:20Z",
-  "sourceSha": "51d1d342b1b5396c57e1a27fb44de3e965e3b778",
+  "tag": "v1.16.0",
+  "version": "1.16.0",
+  "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.16.0",
+  "publishedAt": "2026-12-29T06:29:27Z",
+  "sourceSha": "140861de4b49151784c3bcf049a6c304915d9dec",
   "notes": {
     "en": {
-      "title": "Linux AppImage startup fix",
+      "title": "Windows Explorer and SVN merge improvements",
       "items": [
-        "Use the system Wayland client library to fix a blank AppImage window on Void Linux.",
-        "Reduce the download sizes of AppImage, DEB, RPM and macOS DMG packages."
+        "Use SVN commands from the Windows File Explorer context menu.",
+        "Select two revisions with Command-click or Ctrl-click and compare them from the context menu. Comparisons follow SVN copy history.",
+        "Merge drafts include the original commit messages in revision order."
       ]
     },
     "zh-CN": {
-      "title": "修复 Linux AppImage 启动灰窗",
+      "title": "Windows 资源管理器与 SVN 合并改进",
       "items": [
-        "改用系统 Wayland 客户端库，修复 Void Linux 上 AppImage 启动后显示空白窗口的问题。",
-        "缩小 AppImage、DEB、RPM 和 macOS DMG 的下载体积。"
+        "在 Windows 文件资源管理器右键菜单中使用 SVN 命令。",
+        "按住 Command 或 Ctrl 点击选择两个修订，再从右键菜单对比。对比支持沿 SVN 复制历史查找版本。",
+        "合并说明按修订号升序附上原提交说明。"
       ]
     },
     "zh-TW": {
-      "title": "修正 Linux AppImage 啟動空白視窗",
+      "title": "Windows 檔案總管與 SVN 合併改進",
       "items": [
-        "改用系統 Wayland 用戶端程式庫，修正 Void Linux 上 AppImage 啟動後顯示空白視窗的問題。",
-        "縮小 AppImage、DEB、RPM 與 macOS DMG 的下載大小。"
+        "在 Windows 檔案總管的右鍵選單中使用 SVN 命令。",
+        "按住 Command 或 Ctrl 點選兩個修訂，再從右鍵選單比較。比較支援追蹤 SVN 複製歷史。",
+        "合併說明依修訂號升冪附上原提交說明。"
       ]
     },
     "ja": {
-      "title": "Linux AppImage の起動時の不具合を修正",
+      "title": "Windows エクスプローラーと SVN マージの改善",
       "items": [
-        "システムの Wayland クライアントライブラリを使用し、Void Linux で AppImage のウィンドウが空白になる問題を修正しました。",
-        "AppImage、DEB、RPM、macOS DMG のダウンロードサイズを削減しました。"
+        "Windows エクスプローラーの右クリックメニューから SVN コマンドを実行できます。",
+        "Command または Ctrl キーを押しながら 2 つのリビジョンを選択し、右クリックメニューから比較できます。比較は SVN のコピー履歴をたどります。",
+        "マージ用の下書きに元のコミットメッセージをリビジョン順に追加します。"
       ]
     },
     "ko": {
-      "title": "Linux AppImage 시작 오류 수정",
+      "title": "Windows 파일 탐색기 및 SVN 병합 개선",
       "items": [
-        "시스템 Wayland 클라이언트 라이브러리를 사용하여 Void Linux에서 AppImage 창이 비어 있던 문제를 해결했습니다.",
-        "AppImage, DEB, RPM, macOS DMG의 다운로드 크기를 줄였습니다."
+        "Windows 파일 탐색기의 오른쪽 클릭 메뉴에서 SVN 명령을 실행할 수 있습니다.",
+        "Command 또는 Ctrl 키를 누른 채 리비전 두 개를 선택하고 오른쪽 클릭 메뉴에서 비교할 수 있습니다. 비교 시 SVN 복사 이력을 따릅니다.",
+        "병합 메시지 초안에 원래 커밋 메시지를 리비전 순서대로 추가합니다."
       ]
     }
   }
