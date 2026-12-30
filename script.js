@@ -61,6 +61,12 @@ function showView() {
   for (const item of tour.children) item.setAttribute('aria-pressed', String(item === button));
   themes.forEach(item => item.setAttribute('aria-pressed', String(item.dataset.theme === theme)));
 }
+const incomingTab = tour.querySelector('[data-view="update-incoming"]');
+if (incomingTab) {
+  const incoming = new Image();
+  incoming.onload = () => { incomingTab.hidden = false; };
+  incoming.src = '/assets/screenshots/' + locale + '-update-incoming.png?v=' + screenshot.dataset.release;
+}
 tour.hidden = false;
 tour.addEventListener('click', event => {
   if (!event.target.dataset.view) return;
