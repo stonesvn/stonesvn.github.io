@@ -1,5 +1,53 @@
 [
   {
+    "tag": "v1.16.3",
+    "version": "1.16.3",
+    "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.16.3",
+    "publishedAt": "2026-12-30T08:23:39Z",
+    "notes": {
+      "en": {
+        "title": "Windows status badges and scoped SVN actions",
+        "items": [
+          "Show compact status badges for added SVN projects in Windows Explorer.",
+          "Keep updates and commits within the selected files or folder.",
+          "Clear the commit message after success and retain it on failure."
+        ]
+      },
+      "zh-CN": {
+        "title": "Windows 状态角标与 SVN 操作范围",
+        "items": [
+          "在 Windows 资源管理器中为已添加的 SVN 项目显示状态角标。",
+          "更新和提交只影响选中的文件或目录。",
+          "提交成功后清空说明，失败时保留。"
+        ]
+      },
+      "zh-TW": {
+        "title": "Windows 狀態角標與 SVN 操作範圍",
+        "items": [
+          "在 Windows 檔案總管中為已新增的 SVN 專案顯示狀態角標。",
+          "更新和提交只影響選取的檔案或資料夾。",
+          "提交成功後清空說明，失敗時保留。"
+        ]
+      },
+      "ja": {
+        "title": "Windows のステータスバッジと SVN の操作範囲",
+        "items": [
+          "Windows エクスプローラーで登録済みの SVN プロジェクトにステータスバッジを表示。",
+          "選択したファイルまたはフォルダーに更新とコミットの対象を限定。",
+          "コミット成功時にメッセージを消去し、失敗時は保持。"
+        ]
+      },
+      "ko": {
+        "title": "Windows 상태 배지와 SVN 작업 범위",
+        "items": [
+          "Windows 파일 탐색기에서 등록된 SVN 프로젝트에 상태 배지를 표시합니다.",
+          "선택한 파일 또는 폴더에만 업데이트와 커밋을 적용합니다.",
+          "커밋에 성공하면 메시지를 지우고 실패하면 유지합니다."
+        ]
+      }
+    }
+  },
+  {
     "tag": "v1.16.2",
     "version": "1.16.2",
     "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.16.2",
@@ -182,54 +230,6 @@
         "items": [
           "시스템 Wayland 클라이언트 라이브러리를 사용하여 Void Linux에서 AppImage 창이 비어 있던 문제를 해결했습니다.",
           "AppImage, DEB, RPM, macOS DMG의 다운로드 크기를 줄였습니다."
-        ]
-      }
-    }
-  },
-  {
-    "tag": "v1.15.0",
-    "version": "1.15.0",
-    "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.15.0",
-    "publishedAt": "2026-12-27T08:56:52Z",
-    "notes": {
-      "en": {
-        "title": "Release notifications and SVN revision selection",
-        "items": [
-          "See release notes when StoneSVN finds a new stable version.",
-          "Update an SVN working copy to a specific revision and read syntax-highlighted source in Blame.",
-          "Use more compact layouts in narrow windows."
-        ]
-      },
-      "zh-CN": {
-        "title": "新版提醒与 SVN 修订选择",
-        "items": [
-          "发现新正式版时，在弹窗中查看版本号和更新记录。",
-          "更新 SVN 工作副本到指定修订，逐行追溯支持语法高亮。",
-          "窄窗口下的界面布局更紧凑。"
-        ]
-      },
-      "zh-TW": {
-        "title": "新版提醒與 SVN 修訂選擇",
-        "items": [
-          "發現新正式版時，可在彈出視窗查看版本號和更新記錄。",
-          "可將 SVN 工作副本更新至指定修訂，逐行追溯支援語法醒目提示。",
-          "窄視窗下的介面配置更緊湊。"
-        ]
-      },
-      "ja": {
-        "title": "更新通知と SVN リビジョン選択",
-        "items": [
-          "新しい安定版の通知でバージョンと更新内容を確認できます。",
-          "SVN 作業コピーを指定リビジョンに更新でき、行ごとの履歴に構文強調表示が付きます。",
-          "幅の狭いウィンドウで画面配置がよりコンパクトになりました。"
-        ]
-      },
-      "ko": {
-        "title": "업데이트 알림과 SVN 리비전 선택",
-        "items": [
-          "새 안정 버전이 나오면 알림에서 버전과 업데이트 내역을 확인할 수 있습니다.",
-          "SVN 작업 복사본을 지정한 리비전으로 업데이트할 수 있으며, 줄별 변경 이력에 구문 강조가 적용됩니다.",
-          "좁은 창에서 화면 배치가 더 간결해졌습니다."
         ]
       }
     }

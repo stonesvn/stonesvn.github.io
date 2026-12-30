@@ -1,12 +1,12 @@
 {
-  "tag": "v1.16.2",
+  "tag": "v1.16.3",
   "files": {
-    "mac-arm": "StoneSVN_1.16.2_aarch64.dmg",
-    "mac-intel": "StoneSVN_1.16.2_x64.dmg",
-    "windows-exe": "StoneSVN_1.16.2_x64-setup.exe",
-    "windows-msi": "StoneSVN_1.16.2_x64_en-US.msi",
-    "linux-appimage": "StoneSVN_1.16.2_amd64.AppImage",
-    "linux-deb": "StoneSVN_1.16.2_amd64.deb",
-    "linux-rpm": "StoneSVN-1.16.2-1.x86_64.rpm"
+    "mac-arm": "StoneSVN_1.16.3_aarch64.dmg",
+    "mac-intel": "StoneSVN_1.16.3_x64.dmg",
+    "windows-exe": "StoneSVN_1.16.3_x64-setup.exe",
+    "windows-msi": "StoneSVN_1.16.3_x64_en-US.msi",
+    "linux-appimage": "StoneSVN_1.16.3_amd64.AppImage",
+    "linux-deb": "StoneSVN_1.16.3_amd64.deb",
+    "linux-rpm": "StoneSVN-1.16.3-1.x86_64.rpm"
   }
 }

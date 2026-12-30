@@ -1,48 +1,48 @@
 {
-  "tag": "v1.16.2",
-  "version": "1.16.2",
-  "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.16.2",
-  "publishedAt": "2026-12-30T05:36:05Z",
-  "sourceSha": "09ad8ba493f2eb5c46f788cf3a5fe8269aeb376c",
+  "tag": "v1.16.3",
+  "version": "1.16.3",
+  "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.16.3",
+  "publishedAt": "2026-12-30T08:23:39Z",
+  "sourceSha": "b27f1a31f838bb306c43ee38c0de6843df895a61",
   "notes": {
     "en": {
-      "title": "Windows menus and history performance",
+      "title": "Windows status badges and scoped SVN actions",
       "items": [
-        "Fix grey Windows Explorer menus with system-wide shell registration.",
-        "Show incoming SVN history progressively and paginate large file lists.",
-        "Cancel obsolete history queries and load recent commit messages in batches."
+        "Show compact status badges for added SVN projects in Windows Explorer.",
+        "Keep updates and commits within the selected files or folder.",
+        "Clear the commit message after success and retain it on failure."
       ]
     },
     "zh-CN": {
-      "title": "Windows 菜单与历史性能改进",
+      "title": "Windows 状态角标与 SVN 操作范围",
       "items": [
-        "通过系统级注册修复 Windows 右键菜单灰色问题。",
-        "逐步显示 SVN 待更新历史，大型文件列表分页显示。",
-        "取消过期历史查询，分批读取最近提交消息。"
+        "在 Windows 资源管理器中为已添加的 SVN 项目显示状态角标。",
+        "更新和提交只影响选中的文件或目录。",
+        "提交成功后清空说明，失败时保留。"
       ]
     },
     "zh-TW": {
-      "title": "Windows 選單與歷史效能改善",
+      "title": "Windows 狀態角標與 SVN 操作範圍",
       "items": [
-        "透過系統層級註冊修復 Windows 右鍵選單反灰問題。",
-        "逐步顯示 SVN 待更新歷史，大型檔案清單分頁顯示。",
-        "取消過期歷史查詢，分批讀取最近提交訊息。"
+        "在 Windows 檔案總管中為已新增的 SVN 專案顯示狀態角標。",
+        "更新和提交只影響選取的檔案或資料夾。",
+        "提交成功後清空說明，失敗時保留。"
       ]
     },
     "ja": {
-      "title": "Windows メニューと履歴の改善",
+      "title": "Windows のステータスバッジと SVN の操作範囲",
       "items": [
-        "システム全体の登録で Windows メニューの無効化を修正。",
-        "SVN 更新履歴を段階的に表示し、大きなファイル一覧をページ分割。",
-        "古い履歴検索を中止し、最近のコミットメッセージを分割取得。"
+        "Windows エクスプローラーで登録済みの SVN プロジェクトにステータスバッジを表示。",
+        "選択したファイルまたはフォルダーに更新とコミットの対象を限定。",
+        "コミット成功時にメッセージを消去し、失敗時は保持。"
       ]
     },
     "ko": {
-      "title": "Windows 메뉴 및 이력 개선",
+      "title": "Windows 상태 배지와 SVN 작업 범위",
       "items": [
-        "시스템 전체 등록으로 Windows 메뉴 비활성화 문제를 수정합니다.",
-        "SVN 업데이트 이력을 점진적으로 표시하고 큰 파일 목록을 페이지로 나눕니다.",
-        "오래된 이력 검색을 취소하고 최근 커밋 메시지를 나누어 가져옵니다."
+        "Windows 파일 탐색기에서 등록된 SVN 프로젝트에 상태 배지를 표시합니다.",
+        "선택한 파일 또는 폴더에만 업데이트와 커밋을 적용합니다.",
+        "커밋에 성공하면 메시지를 지우고 실패하면 유지합니다."
       ]
     }
   }
