@@ -249,27 +249,29 @@ html[lang=en] .hero h1 span { display: inline-block; text-wrap: balance; }
   #demo:has([data-view="commit"][aria-pressed="true"]) #workspace { object-position: center; }
 }
 
-.explorer-status {
+.explorer-section {
   display: grid;
-  gap: .65rem;
-  padding: 0;
-  margin: 0 0 1rem;
-  list-style: none;
+  gap: clamp(24px, 4vw, 56px);
+  padding-block: clamp(36px, 6vw, 88px);
 }
-.explorer-status li {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: .5rem 1rem;
+.explorer-section .story {
+  max-width: 720px;
 }
-.explorer-file {
-  display: inline-flex;
-  align-items: center;
-  gap: .5rem;
-  font-family: var(--mono, monospace);
+.explorer-gallery {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(16px, 3vw, 36px);
 }
-.explorer-file img {
-  order: -1;
-  flex: none;
+.explorer-gallery figure { margin: 0; }
+.explorer-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #cbd9e5;
+  border-radius: 12px;
+}
+.explorer-gallery figcaption { margin-top: .65rem; }
+@media (max-width: 640px) {
+  .explorer-gallery { grid-template-columns: minmax(0, 1fr); }
 }
