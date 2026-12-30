@@ -126,7 +126,7 @@ jobs:
           fi
           # Keep the older runner compatible and publish only the supported tour views.
           runner="$TOOLS_DIRECTORY/scripts/capture-website.cjs"
-          if rg -q 'SCREENSHOT_INCLUDE_DETAILS' "$runner" && rg -q 'update-incoming.png' "$runner"; then
+          if grep -Fq 'SCREENSHOT_INCLUDE_DETAILS' "$runner" && grep -Fq 'update-incoming.png' "$runner"; then
             captures="$RUNNER_TEMP/website-captures"
             mkdir -p "$captures"
             SCREENSHOT_INCLUDE_DETAILS=1 SCREENSHOT_DIRECTORY="$captures" node "$runner"
