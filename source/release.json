@@ -1,48 +1,48 @@
 {
-  "tag": "v1.16.1",
-  "version": "1.16.1",
-  "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.16.1",
-  "publishedAt": "2026-12-29T08:22:28Z",
-  "sourceSha": "81f8238b66590f9d5202a3d932a3c554866778a1",
+  "tag": "v1.16.2",
+  "version": "1.16.2",
+  "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.16.2",
+  "publishedAt": "2026-12-30T05:36:05Z",
+  "sourceSha": "09ad8ba493f2eb5c46f788cf3a5fe8269aeb376c",
   "notes": {
     "en": {
-      "title": "Automatic view refresh fixes",
+      "title": "Windows menus and history performance",
       "items": [
-        "Refresh working copy status when StoneSVN regains focus.",
-        "Reload Timeline history when returning to the view or application.",
-        "Scan the latest working copy status when opening Commit, preserving drafts and valid file selections."
+        "Fix grey Windows Explorer menus with system-wide shell registration.",
+        "Show incoming SVN history progressively and paginate large file lists.",
+        "Cancel obsolete history queries and load recent commit messages in batches."
       ]
     },
     "zh-CN": {
-      "title": "修复页面自动刷新",
+      "title": "Windows 菜单与历史性能改进",
       "items": [
-        "恢复窗口焦点时刷新工作区状态。",
-        "返回时间线页面或应用时重新读取日志。",
-        "打开提交页面时扫描最新状态，保留草稿和有效文件选择。"
+        "通过系统级注册修复 Windows 右键菜单灰色问题。",
+        "逐步显示 SVN 待更新历史，大型文件列表分页显示。",
+        "取消过期历史查询，分批读取最近提交消息。"
       ]
     },
     "zh-TW": {
-      "title": "修復頁面自動重新整理",
+      "title": "Windows 選單與歷史效能改善",
       "items": [
-        "視窗恢復焦點時重新整理工作區狀態。",
-        "返回時間軸頁面或應用程式時重新讀取記錄。",
-        "開啟提交頁面時掃描最新狀態，保留草稿和有效的檔案選取。"
+        "透過系統層級註冊修復 Windows 右鍵選單反灰問題。",
+        "逐步顯示 SVN 待更新歷史，大型檔案清單分頁顯示。",
+        "取消過期歷史查詢，分批讀取最近提交訊息。"
       ]
     },
     "ja": {
-      "title": "画面の自動更新を修正",
+      "title": "Windows メニューと履歴の改善",
       "items": [
-        "ウィンドウに戻ると作業コピーの状態を更新します。",
-        "タイムライン画面やアプリに戻ると履歴を再取得します。",
-        "コミット画面を開くと最新の状態を確認し、下書きと有効なファイル選択を保持します。"
+        "システム全体の登録で Windows メニューの無効化を修正。",
+        "SVN 更新履歴を段階的に表示し、大きなファイル一覧をページ分割。",
+        "古い履歴検索を中止し、最近のコミットメッセージを分割取得。"
       ]
     },
     "ko": {
-      "title": "화면 자동 새로 고침 수정",
+      "title": "Windows 메뉴 및 이력 개선",
       "items": [
-        "창으로 돌아오면 작업 사본 상태를 새로 고칩니다.",
-        "타임라인 화면이나 앱으로 돌아오면 이력을 다시 불러옵니다.",
-        "커밋 화면을 열 때 최신 상태를 확인하고 초안과 유효한 파일 선택을 유지합니다."
+        "시스템 전체 등록으로 Windows 메뉴 비활성화 문제를 수정합니다.",
+        "SVN 업데이트 이력을 점진적으로 표시하고 큰 파일 목록을 페이지로 나눕니다.",
+        "오래된 이력 검색을 취소하고 최근 커밋 메시지를 나누어 가져옵니다."
       ]
     }
   }
