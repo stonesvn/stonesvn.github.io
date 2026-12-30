@@ -20,7 +20,14 @@ const platform = navigator.userAgentData?.platform || navigator.platform;
 const desktop = /^Win/i.test(platform) ? 'windows' :
   /^Mac/i.test(platform) && navigator.maxTouchPoints < 2 ? 'mac' :
   /^Linux/i.test(platform) && !/Android|CrOS/.test(navigator.userAgent) ? 'linux' : null;
-if (desktop) document.getElementById(desktop + '-download').classList.add('current-os');
+if (desktop) {
+  document.getElementById(desktop + '-download').classList.add('current-os');
+  const download = document.querySelector('[data-platform-download]');
+  if (download) {
+    download.href = '#' + desktop + '-download';
+    download.querySelector('[data-download-label]').textContent = download.dataset[desktop];
+  }
+}
 
 const scale = viewer.querySelector('.scale');
 const viewport = viewer.querySelector('.viewport');
@@ -40,9 +47,12 @@ function showView() {
   const hasThemes = workspace || currentView === 'update';
   const filename = locale + '-' + currentView + (hasThemes ? '-' + theme : '') + '.png';
   const version = screenshot.dataset.release;
-  const src = workspace || properties
-    ? '/assets/screenshots/' + filename + (version ? '?v=' + version : '')
-    : '/assets/tour-1.12.0/' + filename;
+  const legacy = '/assets/tour-1.12.0/' + filename;
+  const src = '/assets/screenshots/' + filename + (version ? '?v=' + version : '');
+  screenshot.onerror = workspace || properties ? null : () => {
+    screenshot.onerror = null;
+    zoom.href = screenshot.src = legacy;
+  };
   zoom.href = screenshot.src = src;
   screenshot.alt = workspace ? originalAlt : 'StoneSVN · ' + button.textContent;
   heading.textContent = workspace ? originalHeading : button.textContent;

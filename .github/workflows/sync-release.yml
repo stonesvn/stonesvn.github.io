@@ -42,7 +42,7 @@ jobs:
           previous=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/sync-release.yml/runs?status=completed&per_page=1" --jq '.workflow_runs[0].conclusion // ""')
           current=$(jq -r '.tag // ""' source/release.json 2>/dev/null || true)
           echo "tag=$tag" >> "$GITHUB_OUTPUT"
-          if [ "$tag" != "$current" ] || [ "$EVENT_NAME" = workflow_dispatch ]; then
+          if [ "$tag" != "$current" ] || [ "$EVENT_NAME" = workflow_dispatch ] || ! test -s assets/screenshots/en-update-incoming.png; then
             echo "sync=true" >> "$GITHUB_OUTPUT"
             echo "deploy=true" >> "$GITHUB_OUTPUT"
           elif [ "$EVENT_NAME" = push ] || { [ -n "$previous" ] && [ "$previous" != success ]; }; then
@@ -124,7 +124,20 @@ jobs:
           if [ -f "$fixture" ]; then
             cp "$fixture" .capture-app/docs/images/workspace-demo.js
           fi
-          node "$TOOLS_DIRECTORY/scripts/capture-website.cjs"
+          # Keep the older runner compatible and publish only the supported tour views.
+          runner="$TOOLS_DIRECTORY/scripts/capture-website.cjs"
+          if rg -q 'SCREENSHOT_INCLUDE_DETAILS' "$runner" && rg -q 'update-incoming.png' "$runner"; then
+            captures="$RUNNER_TEMP/website-captures"
+            mkdir -p "$captures"
+            SCREENSHOT_INCLUDE_DETAILS=1 SCREENSHOT_DIRECTORY="$captures" node "$runner"
+            for locale in en zh-CN zh-TW ja ko; do
+              for view in workspace-light workspace-dark properties commit comparison update-light update-dark update-incoming; do
+                install -m 644 "$captures/$locale-$view.png" "$SCREENSHOT_DIRECTORY/$locale-$view.png"
+              done
+            done
+          else
+            node "$runner"
+          fi
           cd .capture-app
           notes="docs/releases/$RELEASE_TAG.website.json"
           # Backfill only for tags published before automation was introduced.

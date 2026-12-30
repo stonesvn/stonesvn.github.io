@@ -248,3 +248,28 @@ html[lang=en] .hero h1 span { display: inline-block; text-wrap: balance; }
   #demo:has([data-view="comparison"][aria-pressed="true"]) #workspace { object-position: right top; }
   #demo:has([data-view="commit"][aria-pressed="true"]) #workspace { object-position: center; }
 }
+
+.explorer-status {
+  display: grid;
+  gap: .65rem;
+  padding: 0;
+  margin: 0 0 1rem;
+  list-style: none;
+}
+.explorer-status li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+}
+.explorer-file {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  font-family: var(--mono, monospace);
+}
+.explorer-file img {
+  order: -1;
+  flex: none;
+}
