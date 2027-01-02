@@ -1,48 +1,48 @@
 {
-  "tag": "v1.16.3",
-  "version": "1.16.3",
-  "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.16.3",
-  "publishedAt": "2026-12-30T08:23:39Z",
-  "sourceSha": "b27f1a31f838bb306c43ee38c0de6843df895a61",
+  "tag": "v1.16.4",
+  "version": "1.16.4",
+  "url": "https://github.com/firzen/StoneSVN/releases/tag/v1.16.4",
+  "publishedAt": "2027-01-02T02:20:53Z",
+  "sourceSha": "c03fd481411cc95c8695e3f21857d2d120ab3ad4",
   "notes": {
     "en": {
-      "title": "Windows status badges and scoped SVN actions",
+      "title": "Faster global file filtering",
       "items": [
-        "Show compact status badges for added SVN projects in Windows Explorer.",
-        "Keep updates and commits within the selected files or folder.",
-        "Clear the commit message after success and retain it on failure."
+        "Changing ignore rules reuses the current scan when available, so hidden files can reappear without a full SVN scan.",
+        "Repeated refreshes reuse matches even above 10,000 paths. Each rule checks the full path without testing parent directories separately.",
+        "Recursive adds check excluded files with fewer filesystem calls."
       ]
     },
     "zh-CN": {
-      "title": "Windows 状态角标与 SVN 操作范围",
+      "title": "全局忽略性能优化",
       "items": [
-        "在 Windows 资源管理器中为已添加的 SVN 项目显示状态角标。",
-        "更新和提交只影响选中的文件或目录。",
-        "提交成功后清空说明，失败时保留。"
+        "修改忽略规则时优先复用当前扫描结果，恢复显示已隐藏的文件无需重新全量扫描 SVN。",
+        "超过 10,000 条路径时仍可复用上次匹配结果。每条规则直接匹配完整路径，省去逐级匹配父目录的开销。",
+        "递归添加目录时减少文件系统调用，仍会检查被忽略的文件。"
       ]
     },
     "zh-TW": {
-      "title": "Windows 狀態角標與 SVN 操作範圍",
+      "title": "加快全域忽略規則的比對",
       "items": [
-        "在 Windows 檔案總管中為已新增的 SVN 專案顯示狀態角標。",
-        "更新和提交只影響選取的檔案或資料夾。",
-        "提交成功後清空說明，失敗時保留。"
+        "變更忽略規則時優先沿用目前的掃描結果，減少完整掃描 SVN 的次數。",
+        "超過 10,000 筆路徑仍可重用比對結果，並直接比對完整路徑。",
+        "遞迴加入目錄時，檢查忽略項目所需的檔案系統存取次數更少。"
       ]
     },
     "ja": {
-      "title": "Windows のステータスバッジと SVN の操作範囲",
+      "title": "グローバル除外処理の高速化",
       "items": [
-        "Windows エクスプローラーで登録済みの SVN プロジェクトにステータスバッジを表示。",
-        "選択したファイルまたはフォルダーに更新とコミットの対象を限定。",
-        "コミット成功時にメッセージを消去し、失敗時は保持。"
+        "除外ルールの変更時に現在のスキャン結果を再利用し、SVN の全件スキャンを減らします。",
+        "パスが 10,000 件を超えても照合結果を再利用し、親ディレクトリごとの照合を省きます。",
+        "ディレクトリを再帰的に追加する際、除外対象の確認に必要なファイルシステムへのアクセスを減らしました。"
       ]
     },
     "ko": {
-      "title": "Windows 상태 배지와 SVN 작업 범위",
+      "title": "전역 무시 규칙 처리 속도 개선",
       "items": [
-        "Windows 파일 탐색기에서 등록된 SVN 프로젝트에 상태 배지를 표시합니다.",
-        "선택한 파일 또는 폴더에만 업데이트와 커밋을 적용합니다.",
-        "커밋에 성공하면 메시지를 지우고 실패하면 유지합니다."
+        "무시 규칙을 변경할 때 기존 검사 결과를 활용해 SVN 전체 검사 횟수를 줄입니다.",
+        "경로가 10,000개를 넘어도 일치 결과를 재사용하고 상위 폴더를 따로 검사하지 않습니다.",
+        "폴더를 재귀적으로 추가할 때 무시할 파일을 확인하는 데 필요한 파일 시스템 호출을 줄였습니다."
       ]
     }
   }
